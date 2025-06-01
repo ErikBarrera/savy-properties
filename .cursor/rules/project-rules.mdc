@@ -1,0 +1,85 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# Project Guidelines for Cursor
+
+## Stack Overview
+
+* **Framework**: Nuxt 3 (Vue 3 + Composition API)
+* **Styling**: TailwindCSS (no Vuetify or UnoCSS)
+* **Auth & DB**: Supabase (auth, database, storage, edge functions)
+* **App Structure**:
+
+  * **Client side** (main routes like `/`, `/services`, `/contact`, etc.)
+  * **Admin portal** under `/admin/` for internal tools and dashboards
+  * Using **Nuxt layouts**, **composables**, and **components** for reusability
+
+## Auth Setup
+
+* Supabase handles all authentication
+
+  * Google login and Magic Link supported
+  * Admin users vs client users determined by Supabase roles or custom table
+  * Redirects configured in Supabase Auth settings
+* Auth routes:
+
+  * `/login` for clients
+  * `/admin/login` for agents/admins
+
+## Routing & Middleware
+
+* Middleware ensures session exists before entering `/admin/` pages
+* Public pages are open to all users (landing, services, contact)
+* `useSupabaseUser()` and `useSupabaseClient()` handle current user context
+
+## Database
+
+* Supabase handles database with PostgreSQL
+* Use client composables to fetch from tables (`services`, `users`, `properties`, etc.)
+* Server functions via Supabase Edge Functions (if needed)
+
+## Components
+
+* All shared UI goes into `/components`
+* Global layout components like navbar, sidebar, footer
+* Admin-specific components in `/components/admin`
+
+## Composables
+
+* Place under `/composables`
+* For fetching data, auth logic, etc.
+* Example: `useUserRole.ts` to determine if current user is admin
+
+## File Structure
+
+```
+/pages
+  /index.vue
+  /about.vue
+  /login.vue
+  /admin/
+    login.vue
+    dashboard.vue
+/components
+  /Navbar.vue
+  /admin/
+    Sidebar.vue
+/composables
+  useUserRole.ts
+  useProperties.ts
+/layouts
+  default.vue
+  admin.vue
+```
+
+## Other Notes
+
+* No need for Prisma since Supabase provides the DB client
+* Use Supabase directly in your composables for querying
+* SSR can be disabled if needed, otherwise default is fine for web
+
+---
+
+Let’s keep this updated as the app evolves. Ask if you need to update it or add more rules.
