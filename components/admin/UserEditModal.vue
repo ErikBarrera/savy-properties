@@ -105,7 +105,6 @@
       <v-card-actions>
         <v-spacer></v-spacer>
         <v-btn
-          color="grey"
           variant="text"
           @click="closeModal"
         >
@@ -199,7 +198,7 @@ const saveChanges = async () => {
     console.log('id', id)
 
     if (id) {
-      // Remove status and id from updateData as they're not needed in profiles update
+      // Update existing user
       const { status, id: userId, ...profileUpdateData } = updateData
 
       // Update existing user in profiles using email as filter
@@ -242,7 +241,8 @@ const saveChanges = async () => {
 
       if (inviteError) throw inviteError
 
-      // Send invite email
+      // Send invite email for new users
+      console.log('Sending invitation email to new user:', updateData.email)
       const response = await fetch('/api/emails', {
         method: 'POST',
         headers: {
@@ -252,15 +252,19 @@ const saveChanges = async () => {
           email: updateData.email,
           type: 'user_invite',
           variables: {
-            first_name: updateData.first_name,
-            user_type: updateData.user_type
+            first_name: updateData.first_name || '',
+            user_type: updateData.user_type || 'Usuario',
+            login_url: `${window.location.origin}/admin/login`
           }
         })
       })
 
       if (!response.ok) {
-        throw new Error('Failed to send invite email')
+        const errorData = await response.json().catch(() => ({}))
+        throw new Error(errorData.statusMessage || `Failed to send invite email: ${response.status}`)
       }
+
+      console.log('Invitation email sent successfully')
     }
 
     emit('save', userData.value)
@@ -268,6 +272,7 @@ const saveChanges = async () => {
   } catch (error) {
     console.error('Error saving user:', error)
     // You might want to show an error message to the user here
+    alert(`Error: ${error.message}`)
   } finally {
     isSaving.value = false
   }

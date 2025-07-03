@@ -4,7 +4,7 @@ import { createClient } from '@supabase/supabase-js'
 
 const supabase = createClient(
   process.env.SUPABASE_URL!,
-  process.env.SUPABASE_KEY!
+  process.env.SUPABASE_SERVICE_KEY!
 )
 
 export default defineEventHandler(async (event) => {
@@ -20,6 +20,8 @@ export default defineEventHandler(async (event) => {
         })
       }
 
+      console.log(`Fetching email template for type: ${type}`)
+
       // Fetch email template from Supabase
       const { data: emailTemplate, error } = await supabase
         .from('email_templates')
@@ -28,16 +30,21 @@ export default defineEventHandler(async (event) => {
         .single()
 
       if (error || !emailTemplate) {
+        console.error('Email template error:', error)
         throw createError({
           statusCode: 404,
-          statusMessage: 'Email template not found'
+          statusMessage: `Email template not found for type: ${type}`
         })
       }
+
+      console.log('Email template found:', emailTemplate)
 
       // Compile and render the body template with variables
       const template = Handlebars.compile(emailTemplate.body || '')
       const renderedBody = template({
         first_name: variables.first_name || '',
+        user_type: variables.user_type || '',
+        login_url: `${process.env.BASE_URL || 'http://localhost:3000'}/admin/login`,
         ...variables
       })
 
@@ -67,7 +74,7 @@ export default defineEventHandler(async (event) => {
     <tr>
       <td class="v-container-padding-padding" style="overflow-wrap:break-word;word-break:break-word;padding:10px 10px 0px;font-family:'Raleway',sans-serif;" align="left">
         
-  <h1 class="v-text-align v-font-size" style="margin: 0px; line-height: 140%; text-align: center; word-wrap: break-word; font-size: 22px; font-weight: 400;"><strong>${emailTemplate.title}</strong></h1>
+  <h1 class="v-text-align v-font-size" style="margin: 0px; line-height: 140%; text-align: center; word-wrap: break-word; font-size: 22px; font-weight: 400;"><strong>${emailTemplate.title || 'Welcome'}</strong></h1>
 
       </td>
     </tr>
@@ -79,7 +86,7 @@ export default defineEventHandler(async (event) => {
     <tr>
       <td class="v-container-padding-padding" style="overflow-wrap:break-word;word-break:break-word;padding:5px 10px 50px;font-family:'Raleway',sans-serif;" align="left">
         
-  <h1 class="v-text-align v-font-size" style="margin: 0px; color: #5c5c5c; line-height: 140%; text-align: center; word-wrap: break-word; font-size: 14px; font-weight: 400;">${emailTemplate.subtitle}</h1>
+  <h1 class="v-text-align v-font-size" style="margin: 0px; color: #5c5c5c; line-height: 140%; text-align: center; word-wrap: break-word; font-size: 14px; font-weight: 400;">${emailTemplate.subtitle || ''}</h1>
 
       </td>
     </tr>
@@ -119,7 +126,7 @@ export default defineEventHandler(async (event) => {
         
   <div class="v-text-align v-font-size" style="font-size: 14px; line-height: 140%; text-align: justify; word-wrap: break-word;">
 ${renderedBody}
-${emailTemplate.signature}
+${emailTemplate.signature || ''}
   </div>
       </td>
     </tr>
@@ -137,12 +144,16 @@ ${emailTemplate.signature}
   <!--[if IE]></div><![endif]-->
 </body>`
 
+      console.log(`Sending email to: ${email}`)
+      console.log(`Subject: ${emailTemplate.subject || 'Test Email'}`)
+
       await sendEmail({
         to: email,
         subject: emailTemplate.subject || 'Test Email',
         html: htmlContent
       })
 
+      console.log('Email sent successfully')
       return { message: 'Email sent successfully' }
     } catch (error) {
       console.error('Error sending email:', error)
