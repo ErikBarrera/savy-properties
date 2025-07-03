@@ -8,8 +8,19 @@
       width="256"
     >
       <!-- Brand -->
-      <div class="px-6 h-16 flex items-center">
-        <h1 class="text-xl font-bold text-gray-900 dark:text-white">Global</h1>
+      <div class="h-20 flex justify-center items-center">
+        <img
+          v-if="colorMode.value === 'dark'"
+          src="/images/logo_global_inverted.png"
+          alt="Global Investments Logo Dark"
+          class="h-12 w-auto object-contain"
+        />
+        <img
+          v-else
+          src="/images/logo_global_investments-removebg-preview.png"
+          alt="Global Investments Logo"
+          class="h-12 w-auto object-contain"
+        />
       </div>
     
       <!-- User Profile -->
@@ -71,7 +82,7 @@ const user = useSupabaseUser()
 const navItems = [
   { to: '/admin/users', label: 'Usuarios', icon: 'mdi-account-group' },
   { to: '/admin/clients', label: 'Clientes', icon: 'mdi-domain' },
-  { to: '/admin/clientStatus', label: 'Seguimiento', icon: 'mdi-chart-timeline-variant' },
+  { to: '/admin/process', label: 'Seguimiento', icon: 'mdi-chart-timeline-variant' },
   { to: '/admin/properties', label: 'Propiedades', icon: 'mdi-home' },
   { to: '/admin/services', label: 'Servicios', icon: 'mdi-briefcase' },
   { to: '/admin/forms', label: 'Formularios', icon: 'mdi-form-select' },

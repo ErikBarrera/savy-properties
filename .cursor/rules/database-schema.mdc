@@ -1,0 +1,273 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+The database is hosted in Supabase in the URL: https://supabase.com/dashboard/project/esmfmngulyjuhwnrnhws
+
+The schema is the following: 
+
+-- WARNING: This schema is for context only and is not meant to be run.
+-- Table order and constraints may not be valid for execution.
+
+CREATE TABLE public.appointments (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  updated_at timestamp with time zone,
+  client bigint,
+  property bigint,
+  date timestamp with time zone,
+  status text,
+  notes text,
+  link text,
+  calendar_id text,
+  event_id text,
+  CONSTRAINT appointments_pkey PRIMARY KEY (id),
+  CONSTRAINT appointments_client_fkey FOREIGN KEY (client) REFERENCES public.clients(id),
+  CONSTRAINT appointments_property_fkey FOREIGN KEY (property) REFERENCES public.properties(id)
+);
+CREATE TABLE public.clients (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  company text,
+  address text,
+  email text,
+  phone text,
+  type text,
+  profile text,
+  message_wa boolean,
+  message_email boolean,
+  status text,
+  updated_at timestamp with time zone,
+  assigned_to uuid,
+  stage bigint,
+  substage bigint,
+  CONSTRAINT clients_pkey PRIMARY KEY (id),
+  CONSTRAINT clients_assigned_to_fkey FOREIGN KEY (assigned_to) REFERENCES public.profiles(id),
+  CONSTRAINT clients_stage_fkey FOREIGN KEY (stage) REFERENCES public.stages(id),
+  CONSTRAINT clients_substage_fkey FOREIGN KEY (substage) REFERENCES public.substages(id)
+);
+CREATE TABLE public.documents (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  updated_at timestamp with time zone,
+  name text,
+  description text,
+  link text,
+  client bigint,
+  property bigint,
+  user uuid,
+  CONSTRAINT documents_pkey PRIMARY KEY (id),
+  CONSTRAINT documents_client_fkey FOREIGN KEY (client) REFERENCES public.clients(id),
+  CONSTRAINT documents_property_fkey FOREIGN KEY (property) REFERENCES public.properties(id),
+  CONSTRAINT documents_user_fkey FOREIGN KEY (user) REFERENCES public.profiles(id)
+);
+CREATE TABLE public.email_templates (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  subject text,
+  title text,
+  subtitle text,
+  body text,
+  signature text,
+  name text,
+  type text,
+  user_type text,
+  CONSTRAINT email_templates_pkey PRIMARY KEY (id)
+);
+CREATE TABLE public.form_results (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  updated_at timestamp with time zone,
+  client bigint,
+  form bigint,
+  question bigint,
+  answer text,
+  CONSTRAINT form_results_pkey PRIMARY KEY (id),
+  CONSTRAINT form_result_client_fkey FOREIGN KEY (client) REFERENCES public.clients(id),
+  CONSTRAINT form_result_form_fkey FOREIGN KEY (form) REFERENCES public.forms(id),
+  CONSTRAINT form_result_question_fkey FOREIGN KEY (question) REFERENCES public.questions(id)
+);
+CREATE TABLE public.forms (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  updated_at timestamp with time zone,
+  name text,
+  description text,
+  CONSTRAINT forms_pkey PRIMARY KEY (id)
+);
+CREATE TABLE public.logs (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  updated_at timestamp with time zone,
+  property bigint,
+  stage bigint,
+  substage bigint,
+  client bigint,
+  user uuid,
+  service bigint,
+  status text,
+  notes text,
+  form bigint,
+  media bigint,
+  document bigint,
+  CONSTRAINT logs_pkey PRIMARY KEY (id),
+  CONSTRAINT logs_property_fkey FOREIGN KEY (property) REFERENCES public.properties(id),
+  CONSTRAINT logs_stage_fkey FOREIGN KEY (stage) REFERENCES public.stages(id),
+  CONSTRAINT logs_substage_fkey FOREIGN KEY (substage) REFERENCES public.substages(id),
+  CONSTRAINT logs_client_fkey FOREIGN KEY (client) REFERENCES public.clients(id),
+  CONSTRAINT logs_user_fkey FOREIGN KEY (user) REFERENCES public.profiles(id),
+  CONSTRAINT logs_service_fkey FOREIGN KEY (service) REFERENCES public.services(id),
+  CONSTRAINT logs_form_fkey FOREIGN KEY (form) REFERENCES public.forms(id),
+  CONSTRAINT logs_media_fkey FOREIGN KEY (media) REFERENCES public.media(id),
+  CONSTRAINT logs_document_fkey FOREIGN KEY (document) REFERENCES public.documents(id)
+);
+CREATE TABLE public.media (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  updated_at timestamp with time zone,
+  type text,
+  link text,
+  owner uuid,
+  order integer,
+  property bigint,
+  name text,
+  CONSTRAINT media_pkey PRIMARY KEY (id),
+  CONSTRAINT media_owner_fkey FOREIGN KEY (owner) REFERENCES public.profiles(id),
+  CONSTRAINT media_property_fkey FOREIGN KEY (property) REFERENCES public.properties(id)
+);
+CREATE TABLE public.profiles (
+  id uuid NOT NULL,
+  updated_at timestamp with time zone,
+  username text UNIQUE CHECK (char_length(username) >= 3),
+  full_name text,
+  avatar_url text,
+  website text,
+  first_name text,
+  last_name text,
+  email text,
+  phone numeric,
+  user_type text,
+  birthdate timestamp with time zone,
+  theme text DEFAULT 'light'::text,
+  onboarding_completed boolean,
+  created_at timestamp with time zone,
+  CONSTRAINT profiles_pkey PRIMARY KEY (id),
+  CONSTRAINT profiles_id_fkey FOREIGN KEY (id) REFERENCES auth.users(id)
+);
+CREATE TABLE public.properties (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  updated_at timestamp with time zone,
+  name text,
+  description text,
+  address text,
+  street text,
+  neighborhood text,
+  city text,
+  state text,
+  country text,
+  postal_code text,
+  latitude text,
+  longitude text,
+  owner bigint,
+  bedrooms numeric,
+  bathrooms numeric,
+  meters_sq numeric,
+  foot_sq numeric,
+  meters_build numeric,
+  foot_build numeric,
+  broker uuid,
+  cost_min_usd numeric,
+  cost_public_usd numeric,
+  cost_min_mxn numeric,
+  cost_public_mxn numeric,
+  parking_roof smallint,
+  maps_url text,
+  parking smallint,
+  pets text,
+  amenities text,
+  equipment text,
+  type text,
+  objective text,
+  status text,
+  notes text,
+  cost_public boolean,
+  CONSTRAINT properties_pkey PRIMARY KEY (id),
+  CONSTRAINT properties_owner_fkey FOREIGN KEY (owner) REFERENCES public.clients(id),
+  CONSTRAINT properties_broker_fkey FOREIGN KEY (broker) REFERENCES public.profiles(id)
+);
+CREATE TABLE public.property_interests (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  updated_at timestamp with time zone,
+  property bigint,
+  client bigint,
+  status text,
+  substage bigint,
+  CONSTRAINT property_interests_pkey PRIMARY KEY (id),
+  CONSTRAINT property_interests_property_fkey FOREIGN KEY (property) REFERENCES public.properties(id),
+  CONSTRAINT property_interests_client_fkey FOREIGN KEY (client) REFERENCES public.clients(id),
+  CONSTRAINT property_interests_substage_fkey FOREIGN KEY (substage) REFERENCES public.substages(id)
+);
+CREATE TABLE public.questions (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  updated_at timestamp with time zone,
+  name text,
+  question text,
+  form bigint,
+  order integer,
+  type text,
+  options text,
+  CONSTRAINT questions_pkey PRIMARY KEY (id),
+  CONSTRAINT question_form_fkey FOREIGN KEY (form) REFERENCES public.forms(id)
+);
+CREATE TABLE public.services (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  udpated_at timestamp with time zone,
+  name text,
+  description text,
+  cost_mxn numeric,
+  cost_usd numeric,
+  type text,
+  CONSTRAINT services_pkey PRIMARY KEY (id)
+);
+CREATE TABLE public.stages (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  updated_at timestamp with time zone,
+  name text,
+  description text,
+  type text,
+  order integer,
+  CONSTRAINT stages_pkey PRIMARY KEY (id)
+);
+CREATE TABLE public.substages (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  updated_at timestamp with time zone,
+  name text,
+  description text,
+  stage bigint,
+  order_number integer,
+  client_type text,
+  type text,
+  form bigint,
+  CONSTRAINT substages_pkey PRIMARY KEY (id),
+  CONSTRAINT substages_stage_fkey FOREIGN KEY (stage) REFERENCES public.stages(id),
+  CONSTRAINT substages_form_fkey FOREIGN KEY (form) REFERENCES public.forms(id)
+);
+CREATE TABLE public.user_invites (
+  id bigint GENERATED ALWAYS AS IDENTITY NOT NULL,
+  created_at timestamp with time zone NOT NULL DEFAULT now(),
+  email text,
+  user_type text,
+  status text,
+  first_name text,
+  last_name text,
+  phone text,
+  birthdate timestamp with time zone,
+  CONSTRAINT user_invites_pkey PRIMARY KEY (id)
+);

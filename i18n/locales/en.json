@@ -1,0 +1,133 @@
+{
+  "hero": {
+    "badge": "Leader in real estate investments in Mexico",
+    "title": "Invest in your future from",
+    "titleHighlight": "paradise",
+    "subtitle": "Premium properties, immigration procedures and expert legal advice in the best areas of Mexico.",
+    "ctaPrimary": "Get Started",
+    "ctaSecondary": "View Services",
+    "stats": {
+      "properties": "Properties",
+      "clients": "Satisfied Clients",
+      "experience": "Years of Experience"
+    }
+  },
+  "services": {
+    "badge": "About Us",
+    "title": "Complete solutions for your",
+    "titleHighlight": "investment",
+    "subtitle": "We accompany you in every step of your immigration or investment process with an expert team dedicated to your success.",
+    "items": {
+      "personalized": {
+        "title": "Personalized Advisory",
+        "description": "We guide you through every step of your immigration or investment process with an expert team dedicated to your success."
+      },
+      "legal": {
+        "title": "Legal and Immigration Management",
+        "description": "Secure and hassle-free legal procedures, with complete follow-up of your immigration process."
+      },
+      "catalog": {
+        "title": "Property Catalog",
+        "description": "Access exclusive properties in the best areas of Mexico, specially selected for you."
+      }
+    },
+    "cta": "Learn More"
+  },
+  "features": {
+    "badge": "Why Choose Us",
+    "title": "Experience and",
+    "titleHighlight": "trust",
+    "subtitle": "Our goal is to help international investors find their place in Mexico with transparency and professionalism.",
+    "items": {
+      "experience": {
+        "title": "Proven Experience",
+        "description": "More than 10 years helping international investors find their place in Mexico."
+      },
+      "support": {
+        "title": "24/7 Support",
+        "description": "We are available at all times to answer your questions and accompany you in your process."
+      },
+      "transparency": {
+        "title": "Total Transparency",
+        "description": "Clear and transparent processes, with no surprises or hidden costs at any time."
+      },
+      "network": {
+        "title": "Contact Network",
+        "description": "Access to our network of certified professionals, lawyers and real estate agents."
+      }
+    },
+    "stats": {
+      "satisfaction": "Client Satisfaction",
+      "support": "Available Support",
+      "properties": "Available Properties",
+      "years": "Years of Experience"
+    }
+  },
+  "testimonials": {
+    "badge": "Testimonials",
+    "title": "What our",
+    "titleHighlight": "clients",
+    "titleSuffix": "say",
+    "subtitle": "Real success stories from investors who trusted us",
+    "items": [
+      {
+        "name": "Adrian Martínez",
+        "role": "Cancún Investor",
+        "quote": "Thanks to Global Investments I found the ideal property and the process was very easy. The team was professional and guided me through every step."
+      },
+      {
+        "name": "Carlos Ortega",
+        "role": "Foreign Investor",
+        "quote": "The team was very professional and helped me with all the immigration procedures. Now I live in my dream home in Mexico."
+      },
+      {
+        "name": "Ana López",
+        "role": "Real Estate Agent",
+        "quote": "The platform is intuitive and allows me to manage all my clients from one place. Incredible user experience."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to start your investment?",
+    "subtitle": "Join hundreds of investors who have already found their place in Mexico with our help.",
+    "primary": "Get Started",
+    "secondary": "Contact"
+  },
+  "newsletter": {
+    "title": "Subscribe to the newsletter",
+    "subtitle": "Receive news and exclusive properties directly in your email.",
+    "placeholder": "Your email address",
+    "button": "Subscribe"
+  },
+  "footer": {
+    "description": "Your ally in real estate investments and migration in Mexico.",
+    "links": {
+      "title": "Links",
+      "home": "Home",
+      "services": "Services",
+      "testimonials": "Testimonials",
+      "login": "Login"
+    },
+    "services": {
+      "title": "Services",
+      "advisory": "Personalized Advisory",
+      "legal": "Legal Management",
+      "properties": "Premium Properties",
+      "immigration": "Immigration Procedures"
+    },
+    "contact": {
+      "title": "Contact",
+      "email": "info[at]globalinvestments.com",
+      "phone": "+52 998 123 4567",
+      "location": "Cancún, México"
+    },
+    "copyright": "© {year} Global Investments. All rights reserved."
+  },
+  "tabs": {
+    "about": "About Us",
+    "services": "Services",
+    "properties": "Properties",
+    "blog": "Blog",
+    "faqs": "FAQs"
+  }
+} 

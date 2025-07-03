@@ -6,13 +6,13 @@
     >
       <v-card>
         <v-card-title class="text-h5 font-weight-bold text-error">
-          Desactivar {{ entityName }}
+          Eliminar {{ entityName }}
         </v-card-title>
   
         <v-card-text class="pt-4">
-          ¿Estás seguro que deseas desactivar al usuario <strong>{{ item[displayField] }}</strong>?
-          <br>
-          El usuario perderá acceso al sistema.
+          <slot name="confirmation-message">
+            ¿Estás seguro que deseas eliminar <strong>{{ item[displayField] }}</strong>?
+          </slot>
         </v-card-text>
   
         <v-card-actions>
@@ -30,7 +30,7 @@
             @click="handleConfirm"
             :loading="isDeleting"
           >
-            Desactivar
+            Eliminar
           </v-btn>
         </v-card-actions>
       </v-card>
@@ -39,6 +39,7 @@
 
 <script setup>
 import { ref } from 'vue'
+import { useSupabaseClient } from '#imports'
 
 const props = defineProps({
   isOpen: {
@@ -63,9 +64,9 @@ const props = defineProps({
     type: String,
     required: true
   },
-  isAuthUser: {
-    type: Boolean,
-    default: false
+  idField: {
+    type: String,
+    default: 'id'
   }
 })
 
@@ -76,28 +77,27 @@ const isDeleting = ref(false)
 const handleConfirm = async () => {
   isDeleting.value = true
   try {
-    // If it's a user, we need to delete from both auth and database
-    if (props.isAuthUser && props.item.id) {
-      // First delete from auth
-      const { error: authError } = await supabase.auth.admin.deleteUser(props.item.id)
-      if (authError) throw authError
+    // If deleting a form, delete its questions first
+    if (props.tableName === 'forms') {
+      const { error: questionsError } = await supabase
+        .from('questions')
+        .delete()
+        .eq('form', props.item[props.idField])
+
+      if (questionsError) throw questionsError
     }
 
-    // Update user_invites status to 'Inactivo'
-    const { error: dbError } = await supabase
-      .from('user_invites')
-      .update({ 
-        status: 'Inactivo',
-        updated_at: new Date().toISOString()
-      })
-      .eq('email', props.item.email)
+    const { error } = await supabase
+      .from(props.tableName)
+      .delete()
+      .eq(props.idField, props.item[props.idField])
 
-    if (dbError) throw dbError
+    if (error) throw error
 
     emit('confirm')
     emit('update:is-open', false)
   } catch (error) {
-    console.error('Error deactivating user:', error)
+    console.error(`Error deleting ${props.entityName}:`, error)
     emit('error', error)
   } finally {
     isDeleting.value = false

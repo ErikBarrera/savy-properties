@@ -10,20 +10,29 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
+    "@google-cloud/storage": "^7.16.0",
     "@mdi/font": "^7.4.47",
+    "@nuxt/image": "^1.10.0",
+    "@nuxtjs/i18n": "^9.5.6",
     "@supabase/supabase-js": "^2.49.4",
     "@tailwindcss/vite": "^4.1.7",
     "@vueuse/nuxt": "^13.2.0",
     "handlebars": "^4.7.8",
+    "jspdf": "^3.0.1",
+    "jspdf-autotable": "^5.0.2",
+    "loanjs": "^1.1.2",
+    "lucide-vue-next": "^0.523.0",
     "nodemailer": "^7.0.3",
     "nuxt": "^3.17.3",
     "tailwindcss": "^4.1.7",
     "vue": "^3.5.13",
-    "vue-router": "^4.5.1"
+    "vue-router": "^4.5.1",
+    "vuedraggable": "^4.1.0"
   },
   "devDependencies": {
     "@nuxtjs/color-mode": "^3.5.2",
     "@nuxtjs/supabase": "^1.5.1",
+    "@types/google.maps": "^3.58.1",
     "@types/nodemailer": "^6.4.17",
     "@unocss/nuxt": "^66.1.2",
     "unocss": "^66.1.2",
