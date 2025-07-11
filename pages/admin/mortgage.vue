@@ -1,6 +1,6 @@
 <template>
       <ColorScheme placeholder="">
-    <div class="min-h-screen bg-gray-100 dark:bg-gray-900">
+    <div class="min-h-screen">
       <AdminSidebar />
       
       <div class="pl-64"> <!-- Offset for sidebar width -->

@@ -1,19 +1,19 @@
 <template>
   <nav class="fixed top-0 w-full z-50 bg-white/40 backdrop-blur-lg border-b border-gray-200">
     <div class="max-w-7xl mx-auto px-6 flex justify-between items-center h-16">
-      <div class="flex items-center gap-3 font-bold text-xl text-blue-600">
+      <NuxtLink to="/" class="flex items-center gap-3 font-bold text-xl text-blue-600 hover:opacity-80 transition-opacity">
         <NuxtImg
           src="/images/logo_global_investments-removebg-preview.png"
           alt="Global Investments Logo"
           class="h-12 w-auto object-contain"
         />
-      </div>
+      </NuxtLink>
       <div class="hidden md:flex gap-8 items-center text-sm font-medium">
         <NuxtLink to="#about" class="hover:text-[#01265B] transition-colors">{{ $t('tabs.about') }}</NuxtLink>
         <NuxtLink to="#services" class="hover:text-[#01265B] transition-colors">{{ $t('tabs.services') }}</NuxtLink>
         <NuxtLink to="#properties" class="hover:text-[#01265B] transition-colors">{{ $t('tabs.properties') }}</NuxtLink>
         <NuxtLink to="#blog" class="hover:text-[#01265B] transition-colors">{{ $t('tabs.blog') }}</NuxtLink>
-        <NuxtLink to="#faqs" class="hover:text-[#01265B] transition-colors">{{ $t('tabs.faqs') }}</NuxtLink>
+        <NuxtLink to="/faqs" class="hover:text-[#01265B] transition-colors">{{ $t('tabs.faqs') }}</NuxtLink>
         <button 
           @click="setLocale(currentLocale === 'en' ? 'es' : 'en')"
           class="px-3 py-1.5 rounded-lg border border-[#01265B] text-[#01265B] hover:bg-[#01265B] hover:text-white transition-all duration-200 text-sm font-medium"
@@ -35,7 +35,7 @@
         <NuxtLink to="#services" class="block py-2 hover:text-[#01265B] transition-colors">{{ $t('tabs.services') }}</NuxtLink>
         <NuxtLink to="#properties" class="block py-2 hover:text-[#01265B] transition-colors">{{ $t('tabs.properties') }}</NuxtLink>
         <NuxtLink to="#blog" class="block py-2 hover:text-[#01265B] transition-colors">{{ $t('tabs.blog') }}</NuxtLink>
-        <NuxtLink to="#faqs" class="block py-2 hover:text-[#01265B] transition-colors">{{ $t('tabs.faqs') }}</NuxtLink>
+        <NuxtLink to="/faqs" class="block py-2 hover:text-[#01265B] transition-colors">{{ $t('tabs.faqs') }}</NuxtLink>
         <button 
           @click="setLocale(currentLocale === 'en' ? 'es' : 'en')"
           class="block w-full text-left py-2 font-medium text-[#01265B]"

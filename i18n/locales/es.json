@@ -1,7 +1,7 @@
 {
   "hero": {
     "badge": "Líder en inversiones inmobiliarias en México",
-    "title": "Invierte en tu futuro desde el",
+    "title": "Invierte en tu futuro en el",
     "titleHighlight": "paraíso",
     "subtitle": "Propiedades premium, trámites migratorios y asesoría legal experta en las mejores zonas de México.",
     "ctaPrimary": "Comenzar Ahora",
@@ -129,5 +129,31 @@
     "properties": "Propiedades",
     "blog": "Blog",
     "faqs": "FAQs"
+  },
+  "faqs": {
+    "badge": "Preguntas Frecuentes",
+    "title": "Todo lo que necesitas saber sobre",
+    "titleHighlight": "invertir en México",
+    "subtitle": "Encuentra respuestas a las preguntas más comunes sobre inversión inmobiliaria, trámites migratorios y nuestros servicios.",
+    "videoSection": {
+      "title": "Aprende de nuestro",
+      "titleHighlight": "equipo experto",
+      "subtitle": "Mira nuestros videos informativos para entender mejor el proceso de inversión en México.",
+      "video1": {
+        "title": "¿Necesito una corporación para comprar propiedades en las zonas restringidas de México?"
+      }
+    },
+    "contentSection": {
+      "title": "Preguntas",
+      "titleHighlight": "Comunes",
+      "subtitle": "Encuentra respuestas rápidas a las preguntas más frecuentes sobre nuestros servicios.",
+      "placeholder": "Contenido de FAQ próximamente..."
+    },
+    "cta": {
+      "title": "¿Aún tienes preguntas?",
+      "subtitle": "Nuestro equipo experto está listo para ayudarte con cualquier pregunta sobre invertir en México.",
+      "primary": "Contáctanos",
+      "secondary": "Volver al Inicio"
+    }
   }
 } 

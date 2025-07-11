@@ -1,7 +1,7 @@
 {
   "hero": {
     "badge": "Leader in real estate investments in Mexico",
-    "title": "Invest in your future from",
+    "title": "Invest in your future in",
     "titleHighlight": "paradise",
     "subtitle": "Premium properties, immigration procedures and expert legal advice in the best areas of Mexico.",
     "ctaPrimary": "Get Started",
@@ -129,5 +129,31 @@
     "properties": "Properties",
     "blog": "Blog",
     "faqs": "FAQs"
+  },
+  "faqs": {
+    "badge": "Frequently Asked Questions",
+    "title": "Everything you need to know about",
+    "titleHighlight": "investing in Mexico",
+    "subtitle": "Find answers to the most common questions about real estate investment, immigration procedures, and our services.",
+    "videoSection": {
+      "title": "Learn from our",
+      "titleHighlight": "expert team",
+      "subtitle": "Watch our informative videos to better understand the investment process in Mexico.",
+      "video1": {
+        "title": "Do I need a corporation to buy property in Mexico's restricted zones?"
+      }
+    },
+    "contentSection": {
+      "title": "Common",
+      "titleHighlight": "Questions",
+      "subtitle": "Find quick answers to the most frequently asked questions about our services.",
+      "placeholder": "FAQ content coming soon..."
+    },
+    "cta": {
+      "title": "Still have questions?",
+      "subtitle": "Our expert team is ready to help you with any questions about investing in Mexico.",
+      "primary": "Contact Us",
+      "secondary": "Back to Home"
+    }
   }
 } 
