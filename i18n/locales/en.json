@@ -91,7 +91,7 @@
     "title": "Ready to start your investment?",
     "subtitle": "Join hundreds of investors who have already found their place in Mexico with our help.",
     "primary": "Get Started",
-    "secondary": "Contact"
+    "secondary": "Contact Us"
   },
   "newsletter": {
     "title": "Subscribe to the newsletter",
@@ -104,6 +104,7 @@
     "links": {
       "title": "Links",
       "home": "Home",
+      "about": "About Us",
       "services": "Services",
       "testimonials": "Testimonials",
       "login": "Login"
@@ -128,7 +129,8 @@
     "services": "Services",
     "properties": "Properties",
     "blog": "Blog",
-    "faqs": "FAQs"
+    "faqs": "FAQs",
+    "contact": "Contact"
   },
   "faqs": {
     "badge": "Frequently Asked Questions",
@@ -154,6 +156,399 @@
       "subtitle": "Our expert team is ready to help you with any questions about investing in Mexico.",
       "primary": "Contact Us",
       "secondary": "Back to Home"
+    }
+  },
+  "about": {
+    "badge": "About Us",
+    "hero": {
+      "titleHighlight": "Global Investments",
+      "subtitle": "Your all‑in‑one relocation & concierge partner in Mexico"
+    },
+    "whoWeAre": {
+      "title": "More than an immigration service",
+      "description": "Global Investments is a full‑spectrum relocation firm headquartered in Cancún, serving the entire Riviera Maya and beyond. We combine real estate expertise, legal & migration guidance, tax planning, and premium concierge support to turn the dream of living—and thriving—in Mexico into a secure, stress‑free reality.",
+      "mission": "We deliver comprehensive solutions that go beyond traditional immigration services, providing a complete ecosystem for international investors and expatriates.",
+      "missionTitle": "Our Mission",
+      "missionQuote": "To provide an integrated, transparent path for people who want to relocate, invest and flourish in Mexico—legally, safely and joyfully."
+    },
+    "different": {
+      "title": "What makes us different?",
+      "subtitle": "We deliver comprehensive solutions with a personal touch",
+      "endToEnd": {
+        "title": "End‑to‑end relocation",
+        "description": "One dedicated team handles property search, residency paperwork, tax strategy and lifestyle setup—no hand‑offs, no guesswork."
+      },
+      "legal": {
+        "title": "Legal peace of mind",
+        "description": "Our in‑house attorneys and our alliance with DG&H – Legal, Tax & Corporate Experts safeguard every signature."
+      },
+      "investment": {
+        "title": "Smart investment guidance",
+        "description": "Licensed brokers curate opportunities that match your goals—whether a beachfront condo, income‑generating rental, or custom build with partners like Cenotik (private cenote pools)."
+      },
+      "concierge": {
+        "title": "Concierge lifestyle",
+        "description": "School search, health insurance, furniture packages, pet import, golf memberships—whatever you need to feel at home, we arrange it."
+      },
+      "connection": {
+        "title": "Human connection",
+        "description": "Personalized service from founders Rodrigo Marín (Migration & Legal) and Víctor Ruiz (Luxury Real Estate) who treat every client like family."
+      }
+    },
+    "promise": {
+      "title": "Our Promise",
+      "subtitle": "We commit to delivering excellence in every aspect of your relocation journey",
+      "clarity": {
+        "title": "Clarity",
+        "description": "Plain‑English guidance on residency visas, fideicomisos, taxes and local regulations."
+      },
+      "security": {
+        "title": "Security",
+        "description": "Every transaction verified by notaries, tax experts and trusted partners."
+      },
+      "efficiency": {
+        "title": "Efficiency",
+        "description": "Remote purchase options and power‑of‑attorney processes so you can move at your pace."
+      },
+      "lifestyle": {
+        "title": "Lifestyle",
+        "description": "From beach clubs to bespoke cenote pools, we craft the life you've been imagining."
+      }
+    },
+    "founders": {
+      "title": "Meet Our Founders",
+      "subtitle": "The passionate leaders behind Global Investments",
+      "rodrigo": {
+        "name": "Rodrigo Marín",
+        "role": "Migration & Legal Expert",
+        "description": "Rodrigo brings extensive experience in immigration law and legal procedures, ensuring every client's journey is smooth and compliant with Mexican regulations."
+      },
+      "victor": {
+        "name": "Víctor Ruiz",
+        "role": "Luxury Real Estate Specialist",
+        "description": "Víctor specializes in premium real estate investments, helping clients find their perfect property in Mexico's most desirable locations."
+      }
+    },
+    "cta": {
+      "title": "Ready to make Mexico home?",
+      "subtitle": "Whether you're moving for retirement, expanding a business, or seeking a healthier work‑from‑paradise lifestyle, Global Investments is your single point of contact for relocation, real estate, migration, and concierge services.",
+      "primary": "Get Started",
+      "secondary": "Contact Us"
+    }
+  },
+  "servicesPage": {
+    "badge": "Our Services",
+    "hero": {
+      "titleHighlight": "Comprehensive Solutions",
+      "subtitle": "From real estate investment to immigration services, we provide everything you need to make Mexico your new home."
+    },
+    "services": {
+      "title": "Our Services",
+      "subtitle": "Complete solutions for your investment and relocation needs",
+      "realEstate": {
+        "title": "Real Estate Investment",
+        "description": "Premium properties in Mexico's most desirable locations",
+        "items": [
+          {
+            "title": "Property Search & Selection",
+            "description": "Personalized property search based on your preferences, budget, and investment goals."
+          },
+          {
+            "title": "Investment Analysis",
+            "description": "Comprehensive market analysis and investment potential evaluation for each property."
+          },
+          {
+            "title": "Negotiation & Purchase",
+            "description": "Expert negotiation and complete purchase process management."
+          },
+          {
+            "title": "Property Management",
+            "description": "Full property management services including rentals, maintenance, and administration."
+          }
+        ]
+      },
+      "immigration": {
+        "title": "Immigration Services",
+        "description": "Complete immigration and legal support for your move to Mexico",
+        "items": [
+          {
+            "title": "Residency Applications",
+            "description": "Temporary and permanent residency visa applications and processing."
+          },
+          {
+            "title": "Legal Documentation",
+            "description": "All necessary legal documents and certifications for your immigration process."
+          },
+          {
+            "title": "Fideicomiso Setup",
+            "description": "Trust setup for property purchases in restricted zones."
+          },
+          {
+            "title": "Legal Compliance",
+            "description": "Ongoing legal support to ensure compliance with Mexican regulations."
+          }
+        ]
+      },
+      "concierge": {
+        "title": "Concierge Services",
+        "description": "Lifestyle and relocation support to make your transition seamless",
+        "items": [
+          {
+            "title": "Relocation Support",
+            "description": "Complete relocation assistance including moving, setup, and orientation."
+          },
+          {
+            "title": "Lifestyle Services",
+            "description": "School search, health insurance, golf memberships, and exclusive club access."
+          },
+          {
+            "title": "Business Setup",
+            "description": "Business registration, tax planning, and corporate structure setup."
+          },
+          {
+            "title": "Ongoing Support",
+            "description": "24/7 support for all your needs after relocation."
+          }
+        ]
+      },
+      "taxPlanning": {
+        "title": "Tax Planning & Advisory",
+        "description": "Expert tax planning for international investors and expatriates",
+        "items": [
+          {
+            "title": "Tax Strategy",
+            "description": "Comprehensive tax planning for both personal and business investments."
+          },
+          {
+            "title": "Compliance Management",
+            "description": "Ongoing tax compliance and reporting for Mexican tax obligations."
+          },
+          {
+            "title": "International Tax",
+            "description": "Cross-border tax planning and compliance for international investors."
+          },
+          {
+            "title": "Financial Planning",
+            "description": "Long-term financial planning and wealth management strategies."
+          }
+        ]
+      }
+    },
+    "partnerships": {
+      "title": "Strategic Partnerships",
+      "subtitle": "Working with the best to deliver exceptional results",
+      "legal": {
+        "title": "Legal Partners",
+        "description": "Expert legal services through trusted partnerships",
+        "items": [
+          {
+            "name": "DG&H Legal",
+            "description": "Legal, Tax & Corporate Experts providing comprehensive legal support."
+          },
+          {
+            "name": "Notary Services",
+            "description": "Certified notaries for all property transactions and legal documents."
+          }
+        ]
+      },
+      "realEstate": {
+        "title": "Real Estate Partners",
+        "description": "Premium property developers and agencies",
+        "items": [
+          {
+            "name": "Cenotik",
+            "description": "Luxury property development with private cenote pools and exclusive amenities."
+          },
+          {
+            "name": "Premium Developers",
+            "description": "Exclusive partnerships with top-tier property developers in the Riviera Maya."
+          }
+        ]
+      },
+      "lifestyle": {
+        "title": "Lifestyle Partners",
+        "description": "Premium lifestyle and service providers",
+        "items": [
+          {
+            "name": "Golf Clubs",
+            "description": "Exclusive access to premier golf courses and country clubs."
+          },
+          {
+            "name": "Health & Wellness",
+            "description": "Premium health insurance and wellness service providers."
+          },
+          {
+            "name": "Education",
+            "description": "International schools and educational institutions."
+          }
+        ]
+      }
+    },
+    "cta": {
+      "title": "Ready to get started?",
+      "subtitle": "Let us help you find the perfect property and navigate your relocation to Mexico with confidence.",
+      "primary": "Get Started",
+      "secondary": "Contact Us"
+    }
+  },
+  "properties": {
+    "badge": "Properties",
+    "hero": {
+      "title": "Find Your",
+      "titleHighlight": "Dream Property",
+      "subtitle": "Discover exclusive properties in Mexico's most desirable locations"
+    },
+    "filters": {
+      "title": "Filters",
+      "search": "Search properties...",
+      "location": "Location",
+      "type": "Property Type",
+      "objective": "Objective",
+      "priceRange": "Price Range",
+      "bedrooms": "Bedrooms",
+      "bathrooms": "Bathrooms",
+      "apply": "Apply Filters",
+      "clear": "Clear All",
+      "types": {
+        "all": "All Types",
+        "house": "House",
+        "apartment": "Apartment",
+        "condo": "Land",
+        "villa": "Commercial",
+        "land": "Industrial"
+      },
+      "objectives": {
+        "all": "All Objectives",
+        "sale": "For Sale",
+        "rent": "For Rent"
+      }
+    },
+    "viewToggle": {
+      "list": "List View",
+      "map": "Map View"
+    },
+    "sort": {
+      "title": "Sort by",
+      "priceLow": "Price: Low to High",
+      "priceHigh": "Price: High to Low",
+      "newest": "Newest First",
+      "oldest": "Oldest First"
+    },
+    "results": {
+      "found": "properties found",
+      "noResults": "No properties found",
+      "noResultsDesc": "Try adjusting your filters to find more properties"
+    },
+    "card": {
+      "viewDetails": "View Details",
+      "contactAgent": "Contact Agent",
+      "price": "Price",
+      "bedrooms": "bedrooms",
+      "bathrooms": "bathrooms",
+      "sqft": "ft²",
+      "sqm": "ft²",
+      "parking": "parking spaces",
+      "pets": "Pets allowed",
+      "noPets": "No pets",
+      "yes": "Yes",
+      "no": "No"
+    },
+    "map": {
+      "loading": "Loading map...",
+      "error": "Error loading map"
+    },
+    "detail": {
+      "contactAgent": "Contact Agent",
+      "scheduleVisit": "Schedule Visit",
+      "propertyDetails": "Property Details",
+      "propertyType": "Property Type",
+      "bedrooms": "Bedrooms",
+      "bathrooms": "Bathrooms",
+      "parking_roof": "Parking with Roof",
+      "parking_no_roof": "Parking without Roof",
+      "squareFeet": "Construction Area",
+      "squareMeters": "Land Area",
+      "pets": "Pets",
+      "status": "Private Residence",
+      "agentInfo": "Agent Information",
+      "realEstateAgent": "Real Estate Agent",
+      "noAgent": "No agent assigned",
+      "location": "Location",
+      "address": "Address",
+      "viewOnMap": "View on Map",
+      "mapComingSoon": "Interactive Map Coming Soon",
+      "interactiveMap": "Interactive map integration will be available soon",
+      "similarProperties": "Similar Properties",
+      "viewAll": "View All Properties",
+      "morePhotos": "More Photos",
+      "years": "Years",
+      "tabs": {
+        "details": "Details",
+        "description": "Description",
+        "services": "Services"
+      },
+      "noDescription": "No description available",
+      "showMore": "Show More",
+      "showLess": "Show Less",
+      "amenities": "Amenities",
+      "equipment": "Equipment",
+      "noAmenities": "No amenities listed",
+      "noEquipment": "No equipment listed"
+    }
+  },
+  "contact": {
+    "title": "Let's get in touch",
+    "subtitle": "Don't be afraid to say hello with us!",
+    "phone": {
+      "label": "Phone",
+      "value": "+52 998 123 4567"
+    },
+    "email": {
+      "label": "Email",
+      "value": "info[at]globalinvestments.com"
+    },
+    "address": {
+      "label": "Office Address",
+      "value": "Av Uxmal Supermanzana 2 Manzana 1 Lote 14, 77500 Cancún, Q.R.",
+      "mapLink": "See on Google Map"
+    },
+    "form": {
+      "description": "Great! We're excited to hear from you and let's start something special together. call us for any inquiry.",
+      "title": "Contact",
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "Your email address",
+      "phone": "Phone",
+      "phonePlaceholder": "Your phone number",
+      "subject": "Subject",
+      "subjectPlaceholder": "What is this about?",
+      "message": "Tell us about your interested in",
+      "messagePlaceholder": "Tell us about your inquiry or question...",
+      "submit": "Send to us",
+      "sending": "Sending..."
+    }
+  },
+  "blog": {
+    "badge": "Blog",
+    "hero": {
+      "title": "News Blog",
+      "titleHighlight": "Global Investments",
+      "subtitle": "Latest publications and content of interest for our subscribers."
+    },
+    "loading": "Loading posts...",
+    "noPosts": {
+      "title": "No posts available",
+      "description": "We will publish interesting content soon."
+    },
+    "readMore": "Read more",
+    "post": {
+      "loading": "Loading post...",
+      "notFound": {
+        "title": "Post not found",
+        "description": "The post you are looking for does not exist or has been deleted."
+      },
+      "downloadPdf": "Download original PDF"
     }
   }
 } 

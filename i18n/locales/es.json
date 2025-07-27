@@ -91,7 +91,7 @@
     "title": "¿Listo para comenzar tu inversión?",
     "subtitle": "Únete a cientos de inversores que ya han encontrado su lugar en México con nuestra ayuda.",
     "primary": "Comenzar Ahora",
-    "secondary": "Contactar"
+    "secondary": "Contáctanos"
   },
   "newsletter": {
     "title": "Suscríbete al boletín",
@@ -104,6 +104,7 @@
     "links": {
       "title": "Enlaces",
       "home": "Inicio",
+      "about": "Quienes Somos",
       "services": "Servicios",
       "testimonials": "Testimonios",
       "login": "Acceso"
@@ -128,7 +129,8 @@
     "services": "Servicios",
     "properties": "Propiedades",
     "blog": "Blog",
-    "faqs": "FAQs"
+    "faqs": "FAQs",
+    "contact": "Contacto"
   },
   "faqs": {
     "badge": "Preguntas Frecuentes",
@@ -154,6 +156,399 @@
       "subtitle": "Nuestro equipo experto está listo para ayudarte con cualquier pregunta sobre invertir en México.",
       "primary": "Contáctanos",
       "secondary": "Volver al Inicio"
+    }
+  },
+  "about": {
+    "badge": "Quienes Somos",
+    "hero": {
+      "titleHighlight": "Global Investments",
+      "subtitle": "Tu socio integral de reubicación y conserjería en México"
+    },
+    "whoWeAre": {
+      "title": "Más que un servicio migratorio",
+      "description": "Global Investments es una empresa de reubicación integral con sede en Cancún, que sirve a toda la Riviera Maya y más allá. Combinamos experiencia inmobiliaria, orientación legal y migratoria, planificación fiscal y apoyo premium de conserjería para convertir el sueño de vivir—y prosperar—en México en una realidad segura y sin estrés.",
+      "mission": "Entregamos soluciones integrales que van más allá de los servicios migratorios tradicionales, proporcionando un ecosistema completo para inversores internacionales y expatriados.",
+      "missionTitle": "Nuestra Misión",
+      "missionQuote": "Proporcionar un camino integrado y transparente para las personas que quieren reubicarse, invertir y florecer en México—legal, segura y alegremente."
+    },
+    "different": {
+      "title": "¿Qué nos hace diferentes?",
+      "subtitle": "Entregamos soluciones integrales con un toque personal",
+      "endToEnd": {
+        "title": "Reubicación integral",
+        "description": "Un equipo dedicado maneja la búsqueda de propiedades, trámites de residencia, estrategia fiscal y configuración del estilo de vida—sin transferencias, sin conjeturas."
+      },
+      "legal": {
+        "title": "Tranquilidad legal",
+        "description": "Nuestros abogados internos y nuestra alianza con DG&H – Expertos Legales, Fiscales y Corporativos protegen cada firma."
+      },
+      "investment": {
+        "title": "Orientación inteligente de inversión",
+        "description": "Los corredores licenciados curan oportunidades que coinciden con tus objetivos—ya sea un condominio frente al mar, alquiler generador de ingresos, o construcción personalizada con socios como Cenotik (piscinas privadas de cenote)."
+      },
+      "concierge": {
+        "title": "Estilo de vida de conserjería",
+        "description": "Búsqueda de escuelas, seguro de salud, paquetes de muebles, importación de mascotas, membresías de golf—lo que necesites para sentirte en casa, lo organizamos."
+      },
+      "connection": {
+        "title": "Conexión humana",
+        "description": "Servicio personalizado de los fundadores Rodrigo Marín (Migración y Legal) y Víctor Ruiz (Bienes Raíces de Lujo) que tratan a cada cliente como familia."
+      }
+    },
+    "promise": {
+      "title": "Nuestra Promesa",
+      "subtitle": "Nos comprometemos a entregar excelencia en cada aspecto de tu viaje de reubicación",
+      "clarity": {
+        "title": "Claridad",
+        "description": "Orientación en inglés simple sobre visas de residencia, fideicomisos, impuestos y regulaciones locales."
+      },
+      "security": {
+        "title": "Seguridad",
+        "description": "Cada transacción verificada por notarios, expertos fiscales y socios de confianza."
+      },
+      "efficiency": {
+        "title": "Eficiencia",
+        "description": "Opciones de compra remota y procesos de poder notarial para que puedas moverte a tu ritmo."
+      },
+      "lifestyle": {
+        "title": "Estilo de Vida",
+        "description": "Desde clubes de playa hasta piscinas de cenote a medida, creamos la vida que has estado imaginando."
+      }
+    },
+    "founders": {
+      "title": "Conoce a Nuestros Fundadores",
+      "subtitle": "Los líderes apasionados detrás de Global Investments",
+      "rodrigo": {
+        "name": "Rodrigo Marín",
+        "role": "Experto en Migración y Legal",
+        "description": "Rodrigo aporta amplia experiencia en derecho migratorio y procedimientos legales, asegurando que el viaje de cada cliente sea fluido y conforme a las regulaciones mexicanas."
+      },
+      "victor": {
+        "name": "Víctor Ruiz",
+        "role": "Especialista en Bienes Raíces de Lujo",
+        "description": "Víctor se especializa en inversiones inmobiliarias premium, ayudando a los clientes a encontrar su propiedad perfecta en las ubicaciones más deseables de México."
+      }
+    },
+    "cta": {
+      "title": "¿Listo para hacer de México tu hogar?",
+      "subtitle": "Ya sea que te estés mudando para jubilarte, expandir un negocio, o buscar un estilo de vida más saludable trabajando desde el paraíso, Global Investments es tu punto de contacto único para servicios de reubicación, bienes raíces, migración y conserjería.",
+      "primary": "Comenzar Ahora",
+      "secondary": "Contáctanos"
+    }
+  },
+  "servicesPage": {
+    "badge": "Nuestros Servicios",
+    "hero": {
+      "titleHighlight": "Soluciones Integrales",
+      "subtitle": "Desde inversión inmobiliaria hasta servicios migratorios, proporcionamos todo lo que necesitas para hacer de México tu nuevo hogar."
+    },
+    "services": {
+      "title": "Nuestros Servicios",
+      "subtitle": "Soluciones completas para tus necesidades de inversión y reubicación",
+      "realEstate": {
+        "title": "Inversión Inmobiliaria",
+        "description": "Propiedades premium en las ubicaciones más deseables de México",
+        "items": [
+          {
+            "title": "Búsqueda y Selección de Propiedades",
+            "description": "Búsqueda personalizada de propiedades basada en tus preferencias, presupuesto y objetivos de inversión."
+          },
+          {
+            "title": "Análisis de Inversión",
+            "description": "Análisis integral del mercado y evaluación del potencial de inversión para cada propiedad."
+          },
+          {
+            "title": "Negociación y Compra",
+            "description": "Negociación experta y gestión completa del proceso de compra."
+          },
+          {
+            "title": "Gestión de Propiedades",
+            "description": "Servicios completos de gestión de propiedades incluyendo alquileres, mantenimiento y administración."
+          }
+        ]
+      },
+      "immigration": {
+        "title": "Servicios Migratorios",
+        "description": "Apoyo migratorio y legal completo para tu mudanza a México",
+        "items": [
+          {
+            "title": "Solicitudes de Residencia",
+            "description": "Solicitudes y procesamiento de visas de residencia temporal y permanente."
+          },
+          {
+            "title": "Documentación Legal",
+            "description": "Todos los documentos legales y certificaciones necesarias para tu proceso migratorio."
+          },
+          {
+            "title": "Configuración de Fideicomiso",
+            "description": "Configuración de fideicomiso para compras de propiedades en zonas restringidas."
+          },
+          {
+            "title": "Cumplimiento Legal",
+            "description": "Apoyo legal continuo para asegurar el cumplimiento con las regulaciones mexicanas."
+          }
+        ]
+      },
+      "concierge": {
+        "title": "Servicios de Conserjería",
+        "description": "Apoyo de estilo de vida y reubicación para hacer tu transición sin problemas",
+        "items": [
+          {
+            "title": "Apoyo de Reubicación",
+            "description": "Asistencia completa de reubicación incluyendo mudanza, configuración y orientación."
+          },
+          {
+            "title": "Servicios de Estilo de Vida",
+            "description": "Búsqueda de escuelas, seguro de salud, membresías de golf y acceso exclusivo a clubes."
+          },
+          {
+            "title": "Configuración de Negocios",
+            "description": "Registro de negocios, planificación fiscal y configuración de estructura corporativa."
+          },
+          {
+            "title": "Apoyo Continuo",
+            "description": "Soporte 24/7 para todas tus necesidades después de la reubicación."
+          }
+        ]
+      },
+      "taxPlanning": {
+        "title": "Planificación Fiscal y Asesoría",
+        "description": "Planificación fiscal experta para inversores internacionales y expatriados",
+        "items": [
+          {
+            "title": "Estrategia Fiscal",
+            "description": "Planificación fiscal integral para inversiones personales y empresariales."
+          },
+          {
+            "title": "Gestión de Cumplimiento",
+            "description": "Cumplimiento fiscal continuo y reportes para obligaciones fiscales mexicanas."
+          },
+          {
+            "title": "Fiscal Internacional",
+            "description": "Planificación fiscal transfronteriza y cumplimiento para inversores internacionales."
+          },
+          {
+            "title": "Planificación Financiera",
+            "description": "Estrategias de planificación financiera a largo plazo y gestión de riqueza."
+          }
+        ]
+      }
+    },
+    "partnerships": {
+      "title": "Alianzas Estratégicas",
+      "subtitle": "Trabajando con los mejores para entregar resultados excepcionales",
+      "legal": {
+        "title": "Socios Legales",
+        "description": "Servicios legales expertos a través de alianzas de confianza",
+        "items": [
+          {
+            "name": "DG&H Legal",
+            "description": "Expertos Legales, Fiscales y Corporativos que proporcionan apoyo legal integral."
+          },
+          {
+            "name": "Servicios Notariales",
+            "description": "Notarios certificados para todas las transacciones inmobiliarias y documentos legales."
+          }
+        ]
+      },
+      "realEstate": {
+        "title": "Socios Inmobiliarios",
+        "description": "Desarrolladores y agencias inmobiliarias premium",
+        "items": [
+          {
+            "name": "Cenotik",
+            "description": "Desarrollo de propiedades de lujo con piscinas privadas de cenote y amenidades exclusivas."
+          },
+          {
+            "name": "Desarrolladores Premium",
+            "description": "Alianzas exclusivas con desarrolladores inmobiliarios de primer nivel en la Riviera Maya."
+          }
+        ]
+      },
+      "lifestyle": {
+        "title": "Socios de Estilo de Vida",
+        "description": "Proveedores premium de estilo de vida y servicios",
+        "items": [
+          {
+            "name": "Clubes de Golf",
+            "description": "Acceso exclusivo a campos de golf y clubes de campo de primer nivel."
+          },
+          {
+            "name": "Salud y Bienestar",
+            "description": "Proveedores premium de seguro de salud y servicios de bienestar."
+          },
+          {
+            "name": "Educación",
+            "description": "Escuelas internacionales e instituciones educativas."
+          }
+        ]
+      }
+    },
+    "cta": {
+      "title": "¿Listo para comenzar?",
+      "subtitle": "Déjanos ayudarte a encontrar la propiedad perfecta y navegar tu reubicación a México con confianza.",
+      "primary": "Comenzar Ahora",
+      "secondary": "Contáctanos"
+    }
+  },
+  "properties": {
+    "badge": "Propiedades",
+    "hero": {
+      "title": "Encuentra tu",
+      "titleHighlight": "Propiedad Soñada",
+      "subtitle": "Descubre propiedades exclusivas en las mejores ubicaciones de México"
+    },
+    "filters": {
+      "title": "Filtros",
+      "search": "Buscar propiedades...",
+      "location": "Ubicación",
+      "type": "Tipo de Propiedad",
+      "objective": "Objetivo",
+      "priceRange": "Rango de Precio",
+      "bedrooms": "Recámaras",
+      "bathrooms": "Baños",
+      "apply": "Aplicar Filtros",
+      "clear": "Limpiar Todo",
+      "types": {
+        "all": "Todos los Tipos",
+        "house": "Casa",
+        "apartment": "Departamento",
+        "condo": "Terreno",
+        "villa": "Comercial",
+        "land": "Industrial"
+      },
+      "objectives": {
+        "all": "Todos los Objetivos",
+        "sale": "En Venta",
+        "rent": "En Renta"
+      }
+    },
+    "viewToggle": {
+      "list": "Vista de Lista",
+      "map": "Vista de Mapa"
+    },
+    "sort": {
+      "title": "Ordenar por",
+      "priceLow": "Precio: Menor a Mayor",
+      "priceHigh": "Precio: Mayor a Menor",
+      "newest": "Más Recientes",
+      "oldest": "Más Antiguos"
+    },
+    "results": {
+      "found": "propiedades encontradas",
+      "noResults": "No se encontraron propiedades",
+      "noResultsDesc": "Intenta ajustar tus filtros para encontrar más propiedades"
+    },
+    "card": {
+      "viewDetails": "Ver Detalles",
+      "contactAgent": "Contactar Agente",
+      "price": "Precio",
+      "bedrooms": "recámaras",
+      "bathrooms": "baños",
+      "sqft": "m²",
+      "sqm": "m²",
+      "parking": "lugares de estacionamiento",
+      "pets": "Mascotas permitidas",
+      "noPets": "No mascotas",
+      "yes": "Si",
+      "no": "No"
+    },
+    "map": {
+      "loading": "Cargando mapa...",
+      "error": "Error al cargar el mapa"
+    },
+    "detail": {
+      "contactAgent": "Contactar Agente",
+      "scheduleVisit": "Agendar Visita",
+      "propertyDetails": "Detalles de la Propiedad",
+      "propertyType": "Tipo de Propiedad",
+      "bedrooms": "Recámaras",
+      "bathrooms": "Baños",
+      "parking_roof": "Estacionamiento con Techo",
+      "parking_no_roof": "Estacionamiento sin Techo",
+      "squareFeet": "Área Construida",
+      "squareMeters": "Área Terreno",
+      "pets": "Mascotas",
+      "status": "Residencia Privada",
+      "agentInfo": "Información del Agente",
+      "realEstateAgent": "Agente Inmobiliario",
+      "noAgent": "Sin agente asignado",
+      "location": "Ubicación",
+      "address": "Dirección",
+      "viewOnMap": "Ver en Mapa",
+      "mapComingSoon": "Mapa Interactivo Próximamente",
+      "interactiveMap": "La integración del mapa interactivo estará disponible pronto",
+      "similarProperties": "Propiedades Similares",
+      "viewAll": "Ver Todas las Propiedades",
+      "morePhotos": "Más Fotos",
+      "years": "Años",
+      "tabs": {
+        "details": "Detalles",
+        "description": "Descripción",
+        "services": "Servicios"
+      },
+      "noDescription": "No hay descripción disponible",
+      "showMore": "Ver Más",
+      "showLess": "Ver Menos",
+      "amenities": "Amenidades",
+      "equipment": "Equipamiento",
+      "noAmenities": "No hay amenidades listadas",
+      "noEquipment": "No hay equipamiento listado"
+    }
+  },
+  "contact": {
+    "title": "Pongámonos en contacto",
+    "subtitle": "¡No tengas miedo de saludarnos!",
+    "phone": {
+      "label": "Teléfono",
+      "value": "+52 998 123 4567"
+    },
+    "email": {
+      "label": "Correo",
+      "value": "info[at]globalinvestments.com"
+    },
+    "address": {
+      "label": "Dirección de Oficina",
+      "value": "Av Uxmal Supermanzana 2 Manzana 1 Lote 14, 77500 Cancún, Q.R.",
+      "mapLink": "Ver en Google Maps"
+    },
+    "form": {
+      "description": "¡Excelente! Estamos emocionados de escuchar de ti y comencemos algo especial juntos. llámanos para cualquier consulta.",
+      "title": "Contacto",
+      "name": "Nombre",
+      "namePlaceholder": "Tu nombre",
+      "email": "Correo",
+      "emailPlaceholder": "Tu dirección de correo",
+      "phone": "Teléfono",
+      "phonePlaceholder": "Tu número de teléfono",
+      "subject": "Asunto",
+      "subjectPlaceholder": "¿De qué se trata?",
+      "message": "Cuéntanos sobre tu interés",
+      "messagePlaceholder": "Cuéntanos sobre tu consulta o pregunta...",
+      "submit": "Enviar",
+      "sending": "Enviando..."
+    }
+  },
+  "blog": {
+    "badge": "Blog",
+    "hero": {
+      "title": "Blog de Noticias",
+      "titleHighlight": "Global Investments",
+      "subtitle": "Últimas publicaciones y contenido de interés para nuestros suscriptores."
+    },
+    "loading": "Cargando posts...",
+    "noPosts": {
+      "title": "No hay posts disponibles",
+      "description": "Pronto publicaremos contenido interesante."
+    },
+    "readMore": "Leer más",
+    "post": {
+      "loading": "Cargando post...",
+      "notFound": {
+        "title": "Post no encontrado",
+        "description": "El post que buscas no existe o ha sido eliminado."
+      },
+      "downloadPdf": "Descargar PDF original"
     }
   }
 } 
