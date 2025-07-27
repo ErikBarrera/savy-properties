@@ -41,6 +41,37 @@
                   </v-card-actions>
                 </v-card>
   
+                <!-- Blog Management Card -->
+                <v-card class="rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200">
+                  <v-card-text class="p-6">
+                    <div class="flex items-start gap-4">
+                      <v-icon
+                        icon="mdi-pencil-edit"
+                        size="40"
+                        color="primary"
+                        class="mt-1"
+                      />
+                      <div>
+                        <h3 class="text-xl font-semibold mb-2">
+                          Gestión de Blog
+                        </h3>
+                        <p>
+                          Crea y edita posts del blog con un editor WYSIWYG. Incluye opciones para adjuntar PDFs como descargas.
+                        </p>
+                      </div>
+                    </div>
+                  </v-card-text>
+                  <v-card-actions class="justify-center pb-6">
+                    <v-btn
+                      color="primary"
+                      to="/admin/blog"
+                      class="px-6"
+                    >
+                      Gestionar Blog
+                    </v-btn>
+                  </v-card-actions>
+                </v-card>
+
                 <!-- More tool cards can be added here -->
               </div>
             </div>

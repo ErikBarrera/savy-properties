@@ -6,13 +6,13 @@
     <!-- Hero Section -->
     <section class="relative py-24 bg-gradient-to-br from-[#01265B]/5 via-[#09015B]/5 to-[#01535B]/5 px-6">
       <div class="max-w-7xl mx-auto text-center">
-        <div class="inline-flex items-center gap-2 bg-gradient-to-r from-[#01265B] to-[#01535B] text-white rounded-full px-6 py-3 mb-6 shadow-lg">
+        <div class="inline-flex items-center gap-2 bg-gradient-to-r from-[#01265B] to-[#01265B] text-white rounded-full px-6 py-3 mb-6 shadow-lg">
           <HelpCircle class="w-5 h-5" />
           <span class="text-sm font-semibold">{{ $t('faqs.badge') }}</span>
         </div>
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 text-gray-900">
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 text-[#01265B]">
           {{ $t('faqs.title') }}
-          <span class="bg-gradient-to-r from-[#01265B] to-[#01535B] bg-clip-text text-transparent">{{ $t('faqs.titleHighlight') }}</span>
+          <span class="bg-gradient-to-r from-[#01265B] to-[#01265B] bg-clip-text text-transparent">{{ $t('faqs.titleHighlight') }}</span>
         </h1>
         <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
           {{ $t('faqs.subtitle') }}
