@@ -9,7 +9,7 @@
 <script setup>
 useHead({
   link: [
-    { rel: 'icon', type: 'image/jpeg', href: '/images/logo puerta azul.jpg' }
+    { rel: 'icon', type: 'image/jpeg', href: '/images/logoPuerta.png' }
   ]
 })
 </script>
