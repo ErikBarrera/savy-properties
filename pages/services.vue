@@ -85,24 +85,33 @@
             {{ $t('servicesPage.partnerships.subtitle') }}
           </p>
         </div>
-
         <div class="grid lg:grid-cols-3 gap-8">
-          <div v-for="(partnership, index) in partnerships" :key="index" 
+          <div v-for="(partnership, index) in partnerships" :key="index"
                class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 hover:shadow-2xl transition-all duration-300">
-            <div class="flex items-center gap-4 mb-6">
-              <div class="w-12 h-12 bg-gradient-to-br from-[#01265B] to-[#01265B] rounded-xl flex items-center justify-center">
-                <component :is="partnership.icon" class="w-6 h-6 text-white" />
-              </div>
-              <h3 class="text-xl font-bold text-gray-900">{{ $t(partnership.titleKey) }}</h3>
-            </div>
-            <p class="text-gray-600 mb-6">{{ $t(partnership.descriptionKey) }}</p>
-            <div class="space-y-4">
-              <div v-for="(partner, partnerIndex) in partnership.items" :key="partnerIndex" 
-                   class="p-4 bg-gradient-to-r from-[#01265B]/5 to-[#01265B]/10 rounded-xl border border-[#01265B]/20">
-                <h4 class="font-semibold text-gray-900 mb-2">{{ $t(partner.nameKey) }}</h4>
-                <p class="text-sm text-gray-600">{{ $t(partner.descriptionKey) }}</p>
-              </div>
-            </div>
+            <Carousel :wrap-around="false" :autoplay="false">
+              <Slide>
+                <div class="flex flex-col items-center justify-center h-56">
+                  <img :src="partnership.logo" :alt="$t(partnership.nameKey) + ' logo'" class="h-32 object-contain mb-4" />
+                  <h3 class="text-xl font-bold text-gray-900 text-center">{{ $t(partnership.nameKey) }}</h3>
+                </div>
+              </Slide>
+              <Slide>
+                <div class="flex flex-col items-center justify-center h-56">
+                  <h4 class="font-semibold text-gray-900 mb-2">{{ $t('servicesPage.partnerships.whatTheyDoTitle') }}</h4>
+                  <p class="text-gray-600 text-center">{{ $t(partnership.whatTheyDoKey) }}</p>
+                </div>
+              </Slide>
+              <Slide>
+                <div class="flex flex-col items-center justify-center h-56">
+                  <h4 class="font-semibold text-gray-900 mb-2">{{ $t('servicesPage.partnerships.roleWithGlobalTitle') }}</h4>
+                  <p class="text-gray-600 text-center">{{ $t(partnership.roleWithGlobalKey) }}</p>
+                </div>
+              </Slide>
+              <template #addons>
+                <Navigation />
+                <Pagination />
+              </template>
+            </Carousel>
           </div>
         </div>
       </div>
@@ -136,12 +145,14 @@ import {
   Briefcase, 
   Building, 
   Shield, 
-  Star, 
+  Gavel, 
   Calculator, 
   Scale, 
   Home, 
   Heart 
 } from 'lucide-vue-next'
+import { Carousel, Slide, Navigation, Pagination } from 'vue3-carousel'
+import 'vue3-carousel/carousel.css'
 
 const { locale } = useI18n()
 
@@ -192,33 +203,29 @@ const services = [
       {
         titleKey: 'servicesPage.services.immigration.items.2.title',
         descriptionKey: 'servicesPage.services.immigration.items.2.description'
-      },
-      {
-        titleKey: 'servicesPage.services.immigration.items.3.title',
-        descriptionKey: 'servicesPage.services.immigration.items.3.description'
       }
     ]
   },
   {
-    titleKey: 'servicesPage.services.concierge.title',
-    descriptionKey: 'servicesPage.services.concierge.description',
-    icon: Star,
+    titleKey: 'servicesPage.services.business.title',
+    descriptionKey: 'servicesPage.services.business.description',
+    icon: Briefcase,
     items: [
       {
-        titleKey: 'servicesPage.services.concierge.items.0.title',
-        descriptionKey: 'servicesPage.services.concierge.items.0.description'
+        titleKey: 'servicesPage.services.business.items.0.title',
+        descriptionKey: 'servicesPage.services.business.items.0.description'
       },
       {
-        titleKey: 'servicesPage.services.concierge.items.1.title',
-        descriptionKey: 'servicesPage.services.concierge.items.1.description'
+        titleKey: 'servicesPage.services.business.items.1.title',
+        descriptionKey: 'servicesPage.services.business.items.1.description'
       },
       {
-        titleKey: 'servicesPage.services.concierge.items.2.title',
-        descriptionKey: 'servicesPage.services.concierge.items.2.description'
+        titleKey: 'servicesPage.services.business.items.2.title',
+        descriptionKey: 'servicesPage.services.business.items.2.description'
       },
       {
-        titleKey: 'servicesPage.services.concierge.items.3.title',
-        descriptionKey: 'servicesPage.services.concierge.items.3.description'
+        titleKey: 'servicesPage.services.business.items.3.title',
+        descriptionKey: 'servicesPage.services.business.items.3.description'
       }
     ]
   },
@@ -244,58 +251,87 @@ const services = [
         descriptionKey: 'servicesPage.services.taxPlanning.items.3.description'
       }
     ]
-  }
+  },
+  {
+    titleKey: 'servicesPage.services.legal.title',
+    descriptionKey: 'servicesPage.services.legal.description',
+    icon: Gavel,
+    items: [
+      {
+        titleKey: 'servicesPage.services.legal.items.0.title',
+        descriptionKey: 'servicesPage.services.legal.items.0.description'
+      },
+      {
+        titleKey: 'servicesPage.services.legal.items.1.title',
+        descriptionKey: 'servicesPage.services.legal.items.1.description'
+      },
+      {
+        titleKey: 'servicesPage.services.legal.items.2.title',
+        descriptionKey: 'servicesPage.services.legal.items.2.description'
+      },
+      {
+        titleKey: 'servicesPage.services.legal.items.3.title',
+        descriptionKey: 'servicesPage.services.legal.items.3.description'
+      }
+    ]
+  },
+  {
+    titleKey: 'servicesPage.services.concierge.title',
+    descriptionKey: 'servicesPage.services.concierge.description',
+    icon: Heart,
+    items: [
+      {
+        titleKey: 'servicesPage.services.concierge.items.0.title',
+        descriptionKey: 'servicesPage.services.concierge.items.0.description'
+      },
+      {
+        titleKey: 'servicesPage.services.concierge.items.1.title',
+        descriptionKey: 'servicesPage.services.concierge.items.1.description'
+      },
+      {
+        titleKey: 'servicesPage.services.concierge.items.2.title',
+        descriptionKey: 'servicesPage.services.concierge.items.2.description'
+      }
+    ]
+  } 
 ]
 
 const partnerships = [
   {
-    titleKey: 'servicesPage.partnerships.legal.title',
-    descriptionKey: 'servicesPage.partnerships.legal.description',
-    icon: Scale,
-    items: [
-      {
-        nameKey: 'servicesPage.partnerships.legal.items.0.name',
-        descriptionKey: 'servicesPage.partnerships.legal.items.0.description'
-      },
-      {
-        nameKey: 'servicesPage.partnerships.legal.items.1.name',
-        descriptionKey: 'servicesPage.partnerships.legal.items.1.description'
-      }
-    ]
+    nameKey: 'servicesPage.partnerships.dzenotik.name',
+    logo: '/images/dzenotik_logo.png',
+    whatTheyDoKey: 'servicesPage.partnerships.dzenotik.whatTheyDo',
+    roleWithGlobalKey: 'servicesPage.partnerships.dzenotik.roleWithGlobal'
   },
   {
-    titleKey: 'servicesPage.partnerships.realEstate.title',
-    descriptionKey: 'servicesPage.partnerships.realEstate.description',
-    icon: Home,
-    items: [
-      {
-        nameKey: 'servicesPage.partnerships.realEstate.items.0.name',
-        descriptionKey: 'servicesPage.partnerships.realEstate.items.0.description'
-      },
-      {
-        nameKey: 'servicesPage.partnerships.realEstate.items.1.name',
-        descriptionKey: 'servicesPage.partnerships.realEstate.items.1.description'
-      }
-    ]
+    nameKey: 'servicesPage.partnerships.dgh.name',
+    logo: '/images/dgh_logo.png',
+    whatTheyDoKey: 'servicesPage.partnerships.dgh.whatTheyDo',
+    roleWithGlobalKey: 'servicesPage.partnerships.dgh.roleWithGlobal'
   },
   {
-    titleKey: 'servicesPage.partnerships.lifestyle.title',
-    descriptionKey: 'servicesPage.partnerships.lifestyle.description',
-    icon: Heart,
-    items: [
-      {
-        nameKey: 'servicesPage.partnerships.lifestyle.items.0.name',
-        descriptionKey: 'servicesPage.partnerships.lifestyle.items.0.description'
-      },
-      {
-        nameKey: 'servicesPage.partnerships.lifestyle.items.1.name',
-        descriptionKey: 'servicesPage.partnerships.lifestyle.items.1.description'
-      },
-      {
-        nameKey: 'servicesPage.partnerships.lifestyle.items.2.name',
-        descriptionKey: 'servicesPage.partnerships.lifestyle.items.2.description'
-      }
-    ]
+    nameKey: 'servicesPage.partnerships.notaria28.name',
+    logo: '/images/notaria28_logo.png',
+    whatTheyDoKey: 'servicesPage.partnerships.notaria28.whatTheyDo',
+    roleWithGlobalKey: 'servicesPage.partnerships.notaria28.roleWithGlobal'
+  },
+  {
+    nameKey: 'servicesPage.partnerships.hairinmexico.name',
+    logo: '/images/hair_logo.png',
+    whatTheyDoKey: 'servicesPage.partnerships.hairinmexico.whatTheyDo',
+    roleWithGlobalKey: 'servicesPage.partnerships.hairinmexico.roleWithGlobal'
+  },
+  {
+    nameKey: 'servicesPage.partnerships.gvv.name',
+    logo: '/images/GVV-04.webp',
+    whatTheyDoKey: 'servicesPage.partnerships.gvv.whatTheyDo',
+    roleWithGlobalKey: 'servicesPage.partnerships.gvv.roleWithGlobal'
+  },
+  {
+    nameKey: 'servicesPage.partnerships.hanani.name',
+    logo: '/images/hana_logo.png',
+    whatTheyDoKey: 'servicesPage.partnerships.hanani.whatTheyDo',
+    roleWithGlobalKey: 'servicesPage.partnerships.hanani.roleWithGlobal'
   }
 ]
 </script>

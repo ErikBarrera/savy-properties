@@ -205,6 +205,81 @@
     clientData.value = { ...newClient }
   }, { deep: true })
   
+  // Helper function to create client services based on type
+  const createClientServices = async (clientId, clientType) => {
+    try {
+      // Check existing services for this client
+      const { data: existingServices, error: existingServicesError } = await supabase
+        .from('client_services')
+        .select('service')
+        .eq('client', clientId)
+
+      if (existingServicesError) throw existingServicesError
+
+      // Get existing service IDs
+      const existingServiceIds = existingServices.map(service => service.service)
+      
+      // Define service mappings - Fixed stage IDs based on actual stage types
+      const serviceMappings = {
+        Legal: { service: 3, stage: 7, substage: 18 }, // Immigration service -> Legal stage
+        Inversionista: { service: 2, stage: 1, substage: 1 }, // Investment service -> Inversion stage
+        Ambos: [
+          { service: 3, stage: 7, substage: 18 }, // Immigration service -> Legal stage
+          { service: 2, stage: 1, substage: 1 }  // Investment service -> Inversion stage
+        ]
+      }
+
+      // Determine which services to create based on client type
+      const servicesToCreate = []
+
+      if (clientType === 'Legal') {
+        // Only create immigration service if it doesn't exist
+        if (!existingServiceIds.includes(3)) {
+          servicesToCreate.push({
+            client: clientId,
+            ...serviceMappings.Legal
+          })
+        }
+      } else if (clientType === 'Inversionista') {
+        // Only create investment service if it doesn't exist
+        if (!existingServiceIds.includes(2)) {
+          servicesToCreate.push({
+            client: clientId,
+            ...serviceMappings.Inversionista
+          })
+        }
+      } else if (clientType === 'Ambos') {
+        // Create immigration service if it doesn't exist
+        if (!existingServiceIds.includes(3)) {
+          servicesToCreate.push({
+            client: clientId,
+            ...serviceMappings.Ambos[0]
+          })
+        }
+        
+        // Create investment service if it doesn't exist
+        if (!existingServiceIds.includes(2)) {
+          servicesToCreate.push({
+            client: clientId,
+            ...serviceMappings.Ambos[1]
+          })
+        }
+      }
+
+      // Insert only the new services
+      if (servicesToCreate.length > 0) {
+        const { error: servicesError } = await supabase
+          .from('client_services')
+          .insert(servicesToCreate)
+
+        if (servicesError) throw servicesError
+      }
+    } catch (error) {
+      console.error('Error creating client services:', error)
+      throw error
+    }
+  }
+
   const save = async () => {
     isSaving.value = true
     try {
@@ -215,6 +290,8 @@
         assigned_to: AssignedTo
       }
       let result
+      let clientId
+      
       if (id) {
         // Update existing client
         const { error } = await supabase
@@ -223,6 +300,7 @@
           .eq('id', id)
         if (error) throw error
         result = { ...dataToSave, id }
+        clientId = id
       } else {
         // Create new client
         const { data, error } = await supabase
@@ -232,7 +310,14 @@
           .single()
         if (error) throw error
         result = data
+        clientId = data.id
       }
+
+      // Create client services based on type if type is specified
+      if (dataToSave.type && ['Legal', 'Inversionista', 'Ambos'].includes(dataToSave.type)) {
+        await createClientServices(clientId, dataToSave.type)
+      }
+
       emit('save', result)
       emit('update:is-open', false)
     } catch (error) {

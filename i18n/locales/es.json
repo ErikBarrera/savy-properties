@@ -95,7 +95,7 @@
   },
   "newsletter": {
     "title": "Suscríbete al boletín",
-    "subtitle": "Recibe noticias y propiedades exclusivas directamente en tu correo.",
+    "subtitle": "Enterate de las mejores oportunidades inmobiliarias y recibe información invaluable de parte de nuestros expertos en Bienes Raíces, Impuestos y Migración.",
     "placeholder": "Tu correo electrónico",
     "button": "Suscribirme"
   },
@@ -250,20 +250,20 @@
         "description": "Propiedades premium en las ubicaciones más deseables de México",
         "items": [
           {
-            "title": "Búsqueda y Selección de Propiedades",
-            "description": "Búsqueda personalizada de propiedades basada en tus preferencias, presupuesto y objetivos de inversión."
+            "title": "Acuerdos de Compra y Venta",
+            "description": "Búsqueda personalizada de propiedades basada en tus preferencias, presupuesto y objetivos de inversión"
           },
           {
-            "title": "Análisis de Inversión",
-            "description": "Análisis integral del mercado y evaluación del potencial de inversión para cada propiedad."
+            "title": "Gestión de Fideicomisos",
+            "description": "Establecimiento y gestión de fideicomisos asegurados con estándares de mejores prácticas"
           },
           {
-            "title": "Negociación y Compra",
-            "description": "Negociación experta y gestión completa del proceso de compra."
+            "title": "Contratos de Alquiler",
+            "description": "Acuerdos de arrendamiento vacacional y comercial lucrativos"
           },
           {
             "title": "Gestión de Propiedades",
-            "description": "Servicios completos de gestión de propiedades incluyendo alquileres, mantenimiento y administración."
+            "description": "Servicios completos de gestión de propiedades incluyendo alquileres, mantenimiento y administración"
           }
         ]
       },
@@ -272,20 +272,38 @@
         "description": "Apoyo migratorio y legal completo para tu mudanza a México",
         "items": [
           {
-            "title": "Solicitudes de Residencia",
-            "description": "Solicitudes y procesamiento de visas de residencia temporal y permanente."
+            "title": "Servicios Individuales",
+            "description": "Residencia temporal y permanente para rentistas, jubilados e inversores. Residencia por lazos familiares. Visas de estudiante y trabajo"
           },
           {
-            "title": "Documentación Legal",
-            "description": "Todos los documentos legales y certificaciones necesarias para tu proceso migratorio."
+            "title": "Servicios Corporativos",
+            "description": "Registro de empleadores extranjeros, contratación de personal internacional y cumplimiento migratorio para empresas"
           },
           {
-            "title": "Configuración de Fideicomiso",
-            "description": "Configuración de fideicomiso para compras de propiedades en zonas restringidas."
+            "title": "Ciudadanía Mexicana",
+            "description": "Naturalización por residencia, matrimonio o familia. Apoyo completo para solicitud, documentación y seguimiento"
+          }
+        ]
+      },
+      "business": {
+        "title": "Soluciones Corporativas",
+        "description": "Apoyo integral para empresas en México",
+        "items": [
+          {
+            "title": "Configuración y Expansión de Negocios",
+            "description": "Incorporaciones, sucursales y subsidiarias para accionistas extranjeros o mexicanos"
           },
           {
-            "title": "Cumplimiento Legal",
-            "description": "Apoyo legal continuo para asegurar el cumplimiento con las regulaciones mexicanas."
+            "title": "Gobierno Corporativo",
+            "description": "Acuerdos de accionistas, apoyo directivo y cumplimiento legal"
+          },
+          {
+            "title": "Reestructuración y Disolución",
+            "description": "Fusiones, adquisiciones o cierre de entidades"
+          },
+          {
+            "title": "Debida Diligencia",
+            "description": "Evaluaciones de riesgo legal y financiero para inversiones o asociaciones"
           }
         ]
       },
@@ -295,41 +313,59 @@
         "items": [
           {
             "title": "Apoyo de Reubicación",
-            "description": "Asistencia completa de reubicación incluyendo mudanza, configuración y orientación."
+            "description": "Asistencia completa de reubicación incluyendo mudanza, configuración y orientación"
           },
           {
             "title": "Servicios de Estilo de Vida",
-            "description": "Búsqueda de escuelas, seguro de salud, membresías de golf y acceso exclusivo a clubes."
-          },
-          {
-            "title": "Configuración de Negocios",
-            "description": "Registro de negocios, planificación fiscal y configuración de estructura corporativa."
+            "description": "Búsqueda de escuelas, seguro de salud, banca y acceso exclusivo a clubes"
           },
           {
             "title": "Apoyo Continuo",
-            "description": "Soporte 24/7 para todas tus necesidades después de la reubicación."
+            "description": "Soporte 24/7 para todas tus necesidades después de la reubicación"
           }
         ]
       },
       "taxPlanning": {
-        "title": "Planificación Fiscal y Asesoría",
-        "description": "Planificación fiscal experta para inversores internacionales y expatriados",
+        "title": "Asesoría Fiscal, Contable y Financiera",
+        "description": "Estrategias especializadas para cumplimiento financiero y eficiencia fiscal",
         "items": [
           {
-            "title": "Estrategia Fiscal",
-            "description": "Planificación fiscal integral para inversiones personales y empresariales."
+            "title": "Planificación y Cumplimiento Fiscal",
+            "description": "Ingresos extranjeros, obligaciones fiscales corporativas y personales"
           },
           {
-            "title": "Gestión de Cumplimiento",
-            "description": "Cumplimiento fiscal continuo y reportes para obligaciones fiscales mexicanas."
+            "title": "Contabilidad y Nómina",
+            "description": "Contabilidad, reportes financieros, nómina y presentaciones cumpliendo con estándares mexicanos e internacionales"
           },
           {
-            "title": "Fiscal Internacional",
-            "description": "Planificación fiscal transfronteriza y cumplimiento para inversores internacionales."
+            "title": "Estrategia Financiera",
+            "description": "Presupuestación, pronósticos y protección de activos"
           },
           {
-            "title": "Planificación Financiera",
-            "description": "Estrategias de planificación financiera a largo plazo y gestión de riqueza."
+            "title": "Servicios de Depósito en Garantía",
+            "description": "Manejo seguro de fondos por terceros para transacciones inmobiliarias o de alto valor"
+          }
+        ]
+      },
+      "legal": {
+        "title": "Contratos Legales y Protección de Activos",
+        "description": "Asegurando acuerdos y activos para individuos y empresas",
+        "items": [
+          {
+            "title": "Contratos y Acuerdos",
+            "description": "Contratos comerciales, de asociación, de servicio y transfronterizos"
+          },
+          {
+            "title": "Planificación de Fideicomisos y Patrimonios",
+            "description": "Fideicomisos inmobiliarios, planificación sucesoria y gestión internacional de activos"
+          },
+          {
+            "title": "Prevención de Disputas",
+            "description": "Cláusulas de mitigación de riesgos y estrategias de defensa legal"
+          },
+          {
+            "title": "Protección de PI y Marcas Comerciales",
+            "description": "Registro, monitoreo y defensa de derechos de propiedad intelectual"
           }
         ]
       }
@@ -382,6 +418,38 @@
             "description": "Escuelas internacionales e instituciones educativas."
           }
         ]
+      },
+      "whatTheyDoTitle": "Qué hacen",
+      "roleWithGlobalTitle": "Rol con Global",
+      "dzenotik": {
+        "name": "Dzenotik",
+        "whatTheyDo": "Diseño y construcción exterior de alta gama, especializado en albercas y espacios inspirados en la belleza natural de Yucatán.",
+        "roleWithGlobal": "Dzenotik es nuestro socio preferido para clientes que buscan mejorar o construir áreas exteriores personalizadas en sus propiedades residenciales. Combinan diseño de lujo con armonía y funcionalidad local."
+      },
+      "dgh": {
+        "name": "DG&H - Domínguez, Gómez & Hurtado",
+        "whatTheyDo": "Firma establecida de asesoría legal, fiscal y financiera con alcance global a través de Monlex International.",
+        "roleWithGlobal": "DG&H apoya a nuestros clientes con consultoría legal, corporativa y fiscal confiable—especialmente para quienes establecen empresas o navegan el complejo panorama fiscal de México."
+      },
+      "notaria28": {
+        "name": "Notaría 28 - Cancún",
+        "whatTheyDo": "Notaría pública integral que formaliza legalmente transacciones inmobiliarias y corporativas.",
+        "roleWithGlobal": "Nuestra notaría de confianza para clientes que requieren validación legal en compras de propiedades, contratos corporativos y otros documentos oficiales, con servicio ético y personalizado."
+      },
+      "hairinmexico": {
+        "name": "Hair in Mexico",
+        "whatTheyDo": "Clínica certificada en Cancún especializada en trasplantes avanzados de cabello, barba y cejas con técnicas FUE y DHI.",
+        "roleWithGlobal": "Como socio de bienestar, Hair in Mexico es recomendado a nuestros clientes enfocados en salud y estética durante su transición a la vida en México."
+      },
+      "gvv": {
+        "name": "GVV Realty Development",
+        "whatTheyDo": "Desarrollo inmobiliario sustentable en Quintana Roo, enfocado en diseño ecológico y creación de valor a largo plazo.",
+        "roleWithGlobal": "GVV es un aliado estratégico en proyectos de desarrollo para nuestros inversionistas, especialmente interesados en sostenibilidad y oportunidades orientadas al retorno de inversión."
+      },
+      "hanani": {
+        "name": "Hana Ni Apartments – Cancún",
+        "whatTheyDo": "Complejo residencial exclusivo en el sur de Cancún con 73 departamentos premium, ubicación privilegiada, seguridad y potencial de inversión.",
+        "roleWithGlobal": "Promovemos Hana Ni a clientes que buscan inversión inmobiliaria inteligente en Cancún—ideal para casas vacacionales, rentas a largo plazo o vida familiar."
       }
     },
     "cta": {
@@ -418,7 +486,7 @@
         "land": "Industrial"
       },
       "objectives": {
-        "all": "Todos los Objetivos",
+        "all": "En Venta/Renta",
         "sale": "En Venta",
         "rent": "En Renta"
       }
@@ -550,5 +618,152 @@
       },
       "downloadPdf": "Descargar PDF original"
     }
+  },
+  "onboarding": {
+    "step1": {
+      "title": "Completa tu Perfil",
+      "subtitle": "Cuéntanos un poco sobre ti para comenzar",
+      "firstName": "Nombre",
+      "firstNamePlaceholder": "Ingresa tu nombre",
+      "lastName": "Apellido",
+      "lastNamePlaceholder": "Ingresa tu apellido",
+      "phone": "Número de Teléfono",
+      "phonePlaceholder": "Ingresa tu número de teléfono",
+      "email": "Correo Electrónico",
+      "emailPlaceholder": "Ingresa tu dirección de correo",
+      "birthdate": "Fecha de Nacimiento",
+      "company": "Empresa (Opcional)",
+      "companyPlaceholder": "Ingresa el nombre de tu empresa",
+      "continue": "Continuar",
+      "saving": "Guardando..."
+    },
+    "step2": {
+      "title": "Selecciona tu Servicio",
+      "subtitle": "Elige el servicio que mejor se adapte a tus necesidades",
+      "immigration": {
+        "title": "Migración",
+        "description": "Servicios y apoyo migratorio"
+      },
+      "investment": {
+        "title": "Inversión",
+        "description": "Servicios de inversión e inmobiliarios"
+      },
+      "both": {
+        "title": "Ambas",
+        "description": "Tanto servicios migratorios como de inversión"
+      },
+      "complete": "Completar Registro",
+      "saving": "Guardando..."
+    }
+  },
+  "clientSidebar": {
+    "profile": "Perfil",
+    "onboarding": "Registro",
+    "forms": "Formularios"
+  },
+  "clientProfile": {
+    "title": "Mi Perfil",
+    "header": {
+      "title": "Configuración de Perfil",
+      "subtitle": "Administra tu información y preferencias"
+    },
+    "fields": {
+      "name": "Nombre",
+      "email": "Correo",
+      "userType": "Tipo de Usuario"
+    },
+    "notConfigured": "No configurado",
+    "userType": "Cliente",
+    "logout": "Cerrar Sesión"
+  },
+  "clientForms": {
+    "title": "Formularios de Servicio",
+    "progress": "Formulario {current} de {total}",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "loading": "Cargando...",
+    "textPlaceholder": "Ingresa tu respuesta",
+    "numberPlaceholder": "Ingresa un número",
+    "confirm": "Confirmar",
+    "saving": "Guardando...",
+    "saveAndContinue": "Guardar y Continuar",
+    "complete": "Completar Formularios",
+    "noFormAvailable": "No hay formularios disponibles para tus servicios",
+    "goToOnboarding": "Completa tu registro primero"
+  },
+  "formTranslations": {
+    "titles": {
+      "migrationProfiling": "Perfilamiento Migración",
+      "investmentProfiling": "Perfilamiento Inversión"
+    },
+    "questions": {
+      "residence": "¿Quieres residir legalmente en México?",
+      "whyResidence": "¿Por qué?",
+      "beenToMexico": "¿Has estado en México antes?",
+      "irregularStatus": "¿Has tenido alguna vez una condición de estancia en México?",
+      "mexicanVisa": "¿Has obtenido alguna vez una visa mexicana?",
+      "workInMexico": "¿Quieres trabajar en México?",
+      "americanVisa": "¿Cuentas con Visa Americana?",
+      "incomeDeclaration": "¿Dónde recibes tus ingresos y dónde los declaras?",
+      "currentResidence": "¿Dónde vives actualmente?",
+      "occupation": "¿A qué te dedicas?",
+      "propertyInterest": "¿En qué tipo de propiedad estás interesado?",
+      "propertyType": "¿Qué tipo de inmueble estás buscando?",
+      "costRange": "¿En qué rango de costo estás buscando el inmueble? En MXN",
+      "familyUnit": "Unidad familiar",
+      "work": "Trabajo",
+      "investment": "Inversión",
+      "retirement": "Retirado/pensión",
+      "secondHome": "Segunda casa",
+      "irregularSituation": "Me encuentro de manera irregular",
+      "obtainedVisa": "Obtuve una visa mexicana"
+    },
+          "options": {
+        "yes": "Sí",
+        "no": "No",
+        "familyUnit": "Unidad familiar",
+        "work": "Trabajo",
+        "investment": "Inversión",
+        "retirement": "Retirado/pensión",
+        "secondHome": "Segunda casa",
+              "irregularSituation": "Me encuentro de manera irregular",
+      "obtainedVisa": "Obtuve una visa mexicana",
+      "confirm": "Confirmar",
+      "accept": "Acepto",
+      "agree": "Estoy de acuerdo",
+      "temporal": "Temporal",
+      "permanent": "Permanente",
+      "border": "Fronterizo",
+      "refugee": "Refugiado",
+      "sale": "Venta",
+      "rent": "Renta",
+      "apartment": "Departamento",
+      "house": "Casa",
+      "land": "Terreno",
+      "commercial": "Comercial",
+      "industrial": "Industrial",
+      "lessThan1M": "<$1M",
+      "oneToThreeM": "$1M-$3M",
+      "threeToFiveM": "$3M-$5M",
+      "fiveToTenM": "$5M-$10M",
+      "moreThan10M": ">$10M"
+      },
+    "placeholders": {
+      "residence": "Si",
+      "stay": "Si",
+      "reason": "Razón"
+    }
+  },
+  "clientThankYou": {
+    "title": "Gracias",
+    "thankYouTitle": "¡Gracias!",
+    "thankYouMessage": "Sus formularios han sido enviados exitosamente. Agradecemos que se tome el tiempo para proporcionarnos esta información.",
+    "representativeTitle": "Próximos Pasos",
+    "representativeMessage": "Un representante de nuestro equipo revisará su información y se comunicará con usted lo antes posible para discutir los próximos pasos en su proceso.",
+    "contactTitle": "Información de Contacto",
+    "phone": "+52 998 123 4567",
+    "email": "info[at]globalinvestments.com",
+    "goToProfile": "Ir al Perfil",
+    "backToHome": "Volver al Inicio"
   }
 } 

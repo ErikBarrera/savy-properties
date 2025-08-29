@@ -29,18 +29,38 @@ const toggleTheme = async () => {
 loading.value = true
 const user = useSupabaseUser()
 
-const { data } = await supabase
-  .from('profiles')
-  .select(`username, website, avatar_url, theme`)
-  .eq('id', user.value.id)
-  .single()
+try {
+  const { data, error } = await supabase
+    .from('profiles')
+    .select(`username, website, avatar_url, theme`)
+    .eq('id', user.value.id)
+    .single()
 
-if (data) {
-  username.value = data.username
-  website.value = data.website
-  avatar_path.value = data.avatar_url
-  theme.value = data.theme || 'light'
-  colorMode.value = data.theme || 'light'
+  if (data && !error) {
+    username.value = data.username
+    website.value = data.website
+    avatar_path.value = data.avatar_url
+    theme.value = data.theme || 'light'
+    colorMode.value = data.theme || 'light'
+  } else if (error && error.code === 'PGRST116') {
+    // Profile doesn't exist yet, use default values
+    console.log('Profile not found, using default values')
+    username.value = ''
+    website.value = ''
+    avatar_path.value = ''
+    theme.value = 'light'
+    colorMode.value = 'light'
+  } else {
+    console.error('Error fetching profile:', error)
+  }
+} catch (error) {
+  console.error('Error in profile fetch:', error)
+  // Use default values on error
+  username.value = ''
+  website.value = ''
+  avatar_path.value = ''
+  theme.value = 'light'
+  colorMode.value = 'light'
 }
 
 loading.value = false
