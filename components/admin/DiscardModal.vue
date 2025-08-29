@@ -48,6 +48,7 @@
   
   <script setup>
   import { ref, watch } from 'vue'
+  import { useSupabaseClient } from '#imports'
   
   const props = defineProps({
     isOpen: {
@@ -57,10 +58,15 @@
     client: {
       type: Object,
       required: true
+    },
+    clientService: {
+      type: Object,
+      default: null
     }
   })
   
   const emit = defineEmits(['update:is-open', 'discard'])
+  const supabase = useSupabaseClient()
   
   const selectedDiscardSubstage = ref(null)
   const discardReason = ref('')
@@ -68,9 +74,16 @@
   
   const loadDiscardSubstages = async () => {
     try {
-      const substages = await $fetch('/api/substages', {
-        query: { stage: 5 }
-      })
+      const { data: substages, error } = await supabase
+        .from('substages')
+        .select('*')
+        .eq('stage', 5)
+        .order('order_number', { ascending: true })
+      
+      if (error) {
+        console.error('Error loading discard substages:', error)
+        return
+      }
       
       if (substages && Array.isArray(substages)) {
         discardSubstages.value = substages.map(s => ({
@@ -92,26 +105,38 @@
   const confirmDiscard = async () => {
     try {
       // Create discard log
-      const newLog = await $fetch('/api/logs', {
-        method: 'POST',
-        body: {
-          client: parseInt(props.client.id),
+      const { data: newLog, error: logError } = await supabase
+        .from('logs')
+        .insert({
+          client: props.client.id,
           stage: 5,
           substage: parseInt(selectedDiscardSubstage.value),
           status: 'inactive',
           notes: discardReason.value
-        }
-      })
+        })
+        .select()
+        .single()
+
+      if (logError) {
+        console.error('Error creating log:', logError)
+        throw logError
+      }
   
-      // Update client status
-      await $fetch(`/api/clients/${props.client.id}`, {
-        method: 'PUT',
-        body: {
-          stage: 5,
-          substage: parseInt(selectedDiscardSubstage.value),
-          status: 'Inactive'
+      // Update client_service status if clientService is provided
+      if (props.clientService) {
+        const { error: updateError } = await supabase
+          .from('client_services')
+          .update({
+            stage: 5,
+            substage: parseInt(selectedDiscardSubstage.value)
+          })
+          .eq('id', props.clientService.id)
+
+        if (updateError) {
+          console.error('Error updating client service:', updateError)
+          throw updateError
         }
-      })
+      }
   
       emit('discard', newLog)
       close()

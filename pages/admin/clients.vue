@@ -78,7 +78,6 @@
                         <template v-slot:item.actions="{ item }">
                         <div class="flex gap-2">
                             <v-btn
-                            v-if="item.substages?.order_number >= 3"
                             size="small"
                             icon="mdi-home"
                             variant="text"
@@ -86,7 +85,6 @@
                             @click="openPropertyInterests(item)"
                             />
                             <v-btn
-                            v-if="item.substages?.order_number >= 4"
                             size="small"
                             icon="mdi-calendar"
                             variant="text"
@@ -101,7 +99,6 @@
                             @click="openFormResults(item)"
                             />
                             <v-btn
-                            v-if="item.substages?.order_number >= 6"
                             size="small"
                             icon="mdi-file-document"
                             variant="text"

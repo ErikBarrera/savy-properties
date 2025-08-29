@@ -52,6 +52,10 @@ const props = defineProps({
     type: Object,
     required: true
   },
+  clientService: {
+    type: Object,
+    default: null
+  },
   title: {
     type: String,
     default: ''
@@ -105,15 +109,15 @@ const saveNote = async () => {
 
     if (logError) throw logError
 
-    // Only update client's stage and substage if shouldUpdateSubstage is true
-    if (props.shouldUpdateSubstage) {
+    // Only update client_service's stage and substage if shouldUpdateSubstage is true
+    if (props.shouldUpdateSubstage && props.clientService) {
       const { error: updateError } = await supabase
-        .from('clients')
+        .from('client_services')
         .update({
           stage: props.stage,
           substage: props.substage
         })
-        .eq('id', props.client.id)
+        .eq('id', props.clientService.id)
 
       if (updateError) throw updateError
     }

@@ -108,6 +108,10 @@
       type: Object,
       required: true
     },
+    clientService: {
+      type: Object,
+      default: null
+    },
     formId: {
       type: Number,
       required: true
@@ -271,28 +275,28 @@
       }
       console.log('Log created successfully:', newLog)
 
-      // 4. Update Client stage and substage only if shouldUpdateSubstage is true
-      if (props.shouldUpdateSubstage) {
-        console.log('Updating client stage and substage:', {
-          clientId: props.client.id,
+      // 4. Update client_service stage and substage only if shouldUpdateSubstage is true
+      if (props.shouldUpdateSubstage && props.clientService) {
+        console.log('Updating client_service stage and substage:', {
+          clientServiceId: props.clientService.id,
           stage: props.stage,
           substage: props.substage
         })
         
-        const { data: updatedClient, error: updateError } = await supabase
-          .from('clients')
+        const { data: updatedClientService, error: updateError } = await supabase
+          .from('client_services')
           .update({
             stage: props.stage,
             substage: props.substage
           })
-          .eq('id', props.client.id)
+          .eq('id', props.clientService.id)
           .select()
 
         if (updateError) {
-          console.error('Error updating client:', updateError)
+          console.error('Error updating client_service:', updateError)
           return
         }
-        console.log('Client updated successfully:', updatedClient)
+        console.log('Client service updated successfully:', updatedClientService)
       }
 
       emit('save', newLog)

@@ -118,7 +118,8 @@
         <!-- New Note Dialog -->
         <NoteModal
           v-model:is-open="isNoteModalOpen"
-          :client="client"
+          :client="client.Client || client"
+          :client-service="client"
           :title="noteModalTitle"
           :stage="noteModalStage"
           :substage="noteModalSubstage"
@@ -129,14 +130,16 @@
         <!-- Discard Dialog -->
         <DiscardModal
           v-model:is-open="isDiscardModalOpen"
-          :client="client"
+          :client="client.Client || client"
+          :client-service="client"
           @discard="handleDiscard"
         />
   
         <!-- Properties Selection Dialog -->
         <PropertyInterest
           v-model:is-open="isPropertiesDialogOpen"
-          :client="client"
+          :client="client.Client || client"
+          :client-service="client"
           :title="nextSubstageDetails?.name"
           :stage="nextSubstageDetails?.Stage?.id"
           :substage="nextSubstageDetails?.id"
@@ -147,7 +150,8 @@
         <!-- Form Dialog -->
         <FormModal
           v-model:is-open="isFormModalOpen"
-          :client="client"
+          :client="client.Client || client"
+          :client-service="client"
           :form-id="formModalData.formId"
           :stage="formModalData.stage"
           :substage="formModalData.substage"
@@ -158,7 +162,8 @@
         <!-- Property Calendar Dialog -->
         <PropertyCalendar
           v-model:is-open="isPropertyCalendarOpen"
-          :client="client"
+          :client="client.Client || client"
+          :client-service="client"
           :stage="nextSubstageDetails?.Stage?.id"
           :substage="nextSubstageDetails?.id"
           :should-update-substage="true"
@@ -170,7 +175,8 @@
         <!-- Document Upload Dialog -->
         <DocumentUpload
           v-model:is-open="isDocumentUploadOpen"
-          :client="client"
+          :client="client.Client || client"
+          :client-service="client"
           :title="nextSubstageDetails?.name"
           :stage="nextSubstageDetails?.Stage?.id"
           :substage="nextSubstageDetails?.id"
@@ -179,6 +185,17 @@
           :property="nextSubstageDetails?.name === 'Apartado' ? selectedProperty : null"
           :appointment-type="nextSubstageDetails?.name === 'Propiedades de Interes' ? 'Activa' : 'Apartada'"
           @save="handleDocumentUpload"
+        />
+
+        <!-- Perfilamiento Modal -->
+        <PerfilamientoModal
+          v-model:is-open="isPerfilamientoModalOpen"
+          :client="client.Client || client"
+          :client-service="client"
+          :stage="perfilamientoModalData.stage"
+          :substage="perfilamientoModalData.substage"
+          @save="handlePerfilamientoSaved"
+          @form-modal="handlePerfilamientoFormModal"
         />
       </v-card>
     </v-dialog>
@@ -189,9 +206,10 @@
   import PropertyInterest from '../admin/PropertyInterest.vue'
   import PropertyCalendar from '../admin/PropertyCalendar.vue'
   import NoteModal from '../admin/NoteModal.vue'
-  import DiscardModal from '../admin/DiscardModal.vue'
-  import FormModal from '../admin/FormModal.vue'
-  import DocumentUpload from '../admin/DocumentUpload.vue'
+import DiscardModal from '../admin/DiscardModal.vue'
+import FormModal from '../admin/FormModal.vue'
+import DocumentUpload from '../admin/DocumentUpload.vue'
+import PerfilamientoModal from '../admin/PerfilamientoModal.vue'
   import { useSupabaseClient } from '#imports'
   
   const props = defineProps({
@@ -240,6 +258,13 @@
   
   // Document upload dialog
   const isDocumentUploadOpen = ref(false)
+
+  // Perfilamiento modal
+  const isPerfilamientoModalOpen = ref(false)
+  const perfilamientoModalData = ref({
+    stage: null,
+    substage: null
+  })
   
   const loadLogs = async () => {
     isLoading.value = true
@@ -257,7 +282,7 @@
             name
           )
         `)
-        .eq('client', props.client.id)
+        .eq('client', props.client.Client?.id || props.client.id)
         .order('created_at', { ascending: false })
 
       if (error) {
@@ -314,13 +339,31 @@
   
   const openNewAction = async () => {
     try {
-      // Get the current substage
+      // Get the current substage from client service
       const currentSubstage = props.client.substage
+      
+      console.log('Client service data:', props.client)
+      console.log('Current substage ID:', currentSubstage)
+      
+      // Get the service type to filter substages
+      const serviceType = props.client.Service?.type
+      
+      if (!serviceType) {
+        console.error('No service type found in client data')
+        return
+      }
   
-      // First get the current substage to know its order
+      // First get the current substage to know its order and stage
       const { data: currentSubstageData, error: currentError } = await supabase
         .from('substages')
-        .select('*')
+        .select(`
+          *,
+          Stage:stages (
+            id,
+            name,
+            type
+          )
+        `)
         .eq('id', currentSubstage)
         .single()
 
@@ -335,28 +378,37 @@
         return
       }
 
-      // Get the next substage using the order
-      const { data: nextSubstage, error } = await supabase
+      // Get the next substage for the same service type
+      const { data: nextSubstages, error } = await supabase
         .from('substages')
         .select(`
           *,
-          Stage:stages (
+          Stage:stages!inner (
             id,
-            name
+            name,
+            type
           )
         `)
-        .eq('order_number', currentSubstageData.order_number + 1)
-        .single()
+        .eq('stages.type', serviceType)
+        .gt('order_number', currentSubstageData.order_number)
+        .order('order_number', { ascending: true })
+        .limit(1)
 
       if (error) {
         console.error('Error getting next substage:', error)
         throw error
       }
-      console.log('Next substage loaded successfully:', nextSubstage)
-      if (!nextSubstage) {
-        console.error('No next substage found')
+      
+      console.log('Next substages found:', nextSubstages)
+      
+      if (!nextSubstages || nextSubstages.length === 0) {
+        console.log('No next substage found - this might be the final substage in this stage')
+        alert('This is the final step in the current stage.')
         return
       }
+      
+      const nextSubstage = nextSubstages[0]
+      console.log('Next substage loaded successfully:', nextSubstage)
   
       if (nextSubstage.type === 'Nota') {
         noteModalTitle.value = nextSubstage.name || 'Progresar a Siguiente Etapa'
@@ -384,6 +436,12 @@
       } else if (nextSubstage.type === 'Documento') {
         nextSubstageDetails.value = nextSubstage
         isDocumentUploadOpen.value = true
+      } else if (nextSubstage.type === 'Perfilamiento') {
+        perfilamientoModalData.value = {
+          stage: nextSubstage.Stage.id,
+          substage: nextSubstage.id
+        }
+        isPerfilamientoModalOpen.value = true
       }
     } catch (error) {
       console.error('Error getting next substage:', error)
@@ -414,8 +472,8 @@
   
   const openNewNote = () => {
     noteModalTitle.value = 'Nueva Nota'
-    noteModalStage.value = props.client.stage
-    noteModalSubstage.value = props.client.substage
+    noteModalStage.value = props.client.stage || props.client.Client?.stage
+    noteModalSubstage.value = props.client.substage || props.client.Client?.substage
     isNoteModalOpen.value = true
   }
   
@@ -453,6 +511,22 @@
     } catch (error) {
       console.error('Error handling document upload:', error)
     }
+  }
+
+  const handlePerfilamientoSaved = (newLog) => {
+    logs.value.unshift(newLog)
+    emit('refresh')
+    // Don't close immediately as we might open FormModal next
+  }
+
+  const handlePerfilamientoFormModal = (data) => {
+    // Set up FormModal with data from PerfilamientoModal
+    formModalData.value = {
+      formId: data.formId,
+      stage: data.stage,
+      substage: data.substage
+    }
+    isFormModalOpen.value = true
   }
   
   watch(() => props.isOpen, async (newValue) => {

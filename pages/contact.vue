@@ -39,8 +39,8 @@
                 </div>
                 <div>
                   <p class="font-semibold text-gray-900">{{ $t('contact.email.label') }}</p>
-                  <a :href="`mailto:${$t('contact.email.value')}`" class="text-[#01265B] hover:text-[#01535B] transition-colors">
-                    {{ $t('contact.email.value') }}
+                  <a :href="`mailto:${$t('contact.email.value').replace('[at]', '@')}`" class="text-[#01265B] hover:text-[#01535B] transition-colors">
+                    {{ $t('contact.email.value').replace('[at]', '@') }}
                   </a>
                 </div>
               </div>

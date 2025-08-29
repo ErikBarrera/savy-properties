@@ -95,7 +95,7 @@
   },
   "newsletter": {
     "title": "Subscribe to the newsletter",
-    "subtitle": "Receive news and exclusive properties directly in your email.",
+    "subtitle": "Find out about the best real estate opportunities and receive invaluable information from our Real Estate, Tax, and Immigration experts.",
     "placeholder": "Your email address",
     "button": "Subscribe"
   },
@@ -250,20 +250,20 @@
         "description": "Premium properties in Mexico's most desirable locations",
         "items": [
           {
-            "title": "Property Search & Selection",
-            "description": "Personalized property search based on your preferences, budget, and investment goals."
+            "title": "Purchase & Sale Agreements",
+            "description": "Personalized property search based on your preferences, budget, and investment goals"
           },
           {
-            "title": "Investment Analysis",
-            "description": "Comprehensive market analysis and investment potential evaluation for each property."
+            "title": "Trust (Fideicomiso) Management",
+            "description": "Establishment and management of secured trusts with best practice standards"
           },
           {
-            "title": "Negotiation & Purchase",
-            "description": "Expert negotiation and complete purchase process management."
+            "title": "Rental Contracts",
+            "description": "Lucrative vacation and commercial lease agreements"
           },
           {
             "title": "Property Management",
-            "description": "Full property management services including rentals, maintenance, and administration."
+            "description": "Full property management services including rentals, maintenance, and administration"
           }
         ]
       },
@@ -272,20 +272,38 @@
         "description": "Complete immigration and legal support for your move to Mexico",
         "items": [
           {
-            "title": "Residency Applications",
-            "description": "Temporary and permanent residency visa applications and processing."
+            "title": "Individual Services",
+            "description": "Temporary & permanent residency for rentiers, retirees, and investors. Residency by family ties. Student and work visas"
           },
           {
-            "title": "Legal Documentation",
-            "description": "All necessary legal documents and certifications for your immigration process."
+            "title": "Corporate Services",
+            "description": "Registering foreign employers, hiring international staff and immigration compliance for companies"
           },
           {
-            "title": "Fideicomiso Setup",
-            "description": "Trust setup for property purchases in restricted zones."
+            "title": "Mexican Citizenship",
+            "description": "Naturalization by residency, marriage, or family. Full support for application, documentation, and follow-up"
+          }
+        ]
+      },
+      "business": {
+        "title": "Corporate Solutions",
+        "description": "Comprehensive support for businesses in Mexico",
+        "items": [
+          {
+            "title": "Business Setup & Expansion",
+            "description": "Incorporations, branches, and subsidiaries for foreign or Mexican shareholders"
           },
           {
-            "title": "Legal Compliance",
-            "description": "Ongoing legal support to ensure compliance with Mexican regulations."
+            "title": "Corporate Governance",
+            "description": "Shareholder agreements, board support, and legal compliance"
+          },
+          {
+            "title": "Restructuring & Dissolution",
+            "description": "Mergers, acquisitions, or closing of entities"
+          },
+          {
+            "title": "Due Diligence",
+            "description": "Legal and financial risk assessments for investments or partnerships"
           }
         ]
       },
@@ -299,11 +317,7 @@
           },
           {
             "title": "Lifestyle Services",
-            "description": "School search, health insurance, golf memberships, and exclusive club access."
-          },
-          {
-            "title": "Business Setup",
-            "description": "Business registration, tax planning, and corporate structure setup."
+            "description": "School search, health insurance, banking, and exclusive club access."
           },
           {
             "title": "Ongoing Support",
@@ -312,24 +326,46 @@
         ]
       },
       "taxPlanning": {
-        "title": "Tax Planning & Advisory",
-        "description": "Expert tax planning for international investors and expatriates",
+        "title": "Tax, Accounting & Financial Advisory",
+        "description": "Specialized strategies for financial compliance and tax efficiency",
         "items": [
           {
-            "title": "Tax Strategy",
-            "description": "Comprehensive tax planning for both personal and business investments."
+            "title": "Tax Planning & Compliance",
+            "description": "Foreign income, corporate, and personal tax obligations"
           },
           {
-            "title": "Compliance Management",
-            "description": "Ongoing tax compliance and reporting for Mexican tax obligations."
+            "title": "Accounting & Payroll",
+            "description": "Bookkeeping, financial reporting, payroll, and filings compliant with Mexican and international standards"
           },
           {
-            "title": "International Tax",
-            "description": "Cross-border tax planning and compliance for international investors."
+            "title": "Financial Strategy",
+            "description": "Budgeting, forecasting, and asset protection"
           },
           {
-            "title": "Financial Planning",
-            "description": "Long-term financial planning and wealth management strategies."
+            "title": "Escrow Services",
+            "description": "Secure third-party handling of funds for property or high-value transactions"
+          }
+        ]
+      },
+      "legal": {
+        "title": "Legal Contracts & Asset Protection",
+        "description": "Securing agreements and assets for individuals and businesses",
+        "items": [
+          {
+            "title": "Contracts & Agreements",
+            "description": "Commercial, partnership, service, and cross-border contracts"
+          },
+          {
+            "title": "Trust & Estate Planning",
+            "description": "Real estate trusts, succession planning, and international asset management"
+          },
+          {
+            "title": "Dispute Prevention",
+            "description": "Risk mitigation clauses and legal defense strategies"
+          },
+          {
+            "title": "IP & Trademark Protection",
+            "description": "Registration, monitoring, and defense of intellectual property rights"
           }
         ]
       }
@@ -382,6 +418,38 @@
             "description": "International schools and educational institutions."
           }
         ]
+      },
+      "whatTheyDoTitle": "What they do",
+      "roleWithGlobalTitle": "Role with Global",
+      "dzenotik": {
+        "name": "Dzenotik",
+        "whatTheyDo": "High-end exterior design and construction, specializing in pools and outdoor spaces inspired by the natural beauty of the Yucatán Peninsula.",
+        "roleWithGlobal": "Dzenotik is our preferred partner for clients looking to enhance or build custom outdoor areas in their residential properties. They combine luxury design with local harmony and functionality."
+      },
+      "dgh": {
+        "name": "DG&H - Domínguez, Gómez & Hurtado",
+        "whatTheyDo": "Established legal, tax, and financial advisory firm with global reach through Monlex International.",
+        "roleWithGlobal": "DG&H supports our clients with reliable legal, corporate, and fiscal consulting—especially for those establishing companies or navigating Mexico’s complex tax landscape."
+      },
+      "notaria28": {
+        "name": "Notaría 28 - Cancún",
+        "whatTheyDo": "Full-service public notary offering legal formalization of real estate and corporate transactions.",
+        "roleWithGlobal": "Our go-to notarial office for clients who need legal validation on property purchases, corporate contracts, and other official documents with ethical and personalized service."
+      },
+      "hairinmexico": {
+        "name": "Hair in Mexico",
+        "whatTheyDo": "Certified clinic in Cancún specializing in advanced hair, beard, and eyebrow transplants using FUE and DHI techniques.",
+        "roleWithGlobal": "As a lifestyle enhancement partner, Hair in Mexico is recommended to our health & wellness-oriented clients seeking top-tier aesthetic care during their transition to life in Mexico."
+      },
+      "gvv": {
+        "name": "GVV Realty Development",
+        "whatTheyDo": "Sustainable real estate development in Quintana Roo with a focus on eco-conscious design and long-term value creation.",
+        "roleWithGlobal": "GVV is a strategic ally in property development projects for our investors, especially those interested in sustainability and ROI-driven opportunities."
+      },
+      "hanani": {
+        "name": "Hana Ni Apartments – Cancún",
+        "whatTheyDo": "Exclusive residential complex in southern Cancún offering 73 premium apartments with prime location, security, and investment potential.",
+        "roleWithGlobal": "We promote Hana Ni to clients seeking smart real estate investment in Cancún—ideal for vacation homes, long-term rentals, or family living."
       }
     },
     "cta": {
@@ -418,7 +486,7 @@
         "land": "Industrial"
       },
       "objectives": {
-        "all": "All Objectives",
+        "all": "For Sale/Rent",
         "sale": "For Sale",
         "rent": "For Rent"
       }
@@ -550,5 +618,152 @@
       },
       "downloadPdf": "Download original PDF"
     }
+  },
+  "onboarding": {
+    "step1": {
+      "title": "Complete Your Profile",
+      "subtitle": "Tell us a bit about yourself to get started",
+      "firstName": "First Name",
+      "firstNamePlaceholder": "Enter your first name",
+      "lastName": "Last Name",
+      "lastNamePlaceholder": "Enter your last name",
+      "phone": "Phone Number",
+      "phonePlaceholder": "Enter your phone number",
+      "email": "Email Address",
+      "emailPlaceholder": "Enter your email address",
+      "birthdate": "Birth Date",
+      "company": "Company (Optional)",
+      "companyPlaceholder": "Enter your company name",
+      "continue": "Continue",
+      "saving": "Saving..."
+    },
+    "step2": {
+      "title": "Select Your Service",
+      "subtitle": "Choose the service that best fits your needs",
+      "immigration": {
+        "title": "Migración",
+        "description": "Immigration services and support"
+      },
+      "investment": {
+        "title": "Inversión",
+        "description": "Investment and real estate services"
+      },
+      "both": {
+        "title": "Ambas",
+        "description": "Both immigration and investment services"
+      },
+      "complete": "Complete Onboarding",
+      "saving": "Saving..."
+    }
+  },
+  "clientSidebar": {
+    "profile": "Profile",
+    "onboarding": "Registration",
+    "forms": "Forms"
+  },
+  "clientProfile": {
+    "title": "My Profile",
+    "header": {
+      "title": "Profile Settings",
+      "subtitle": "Manage your information and preferences"
+    },
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "userType": "User Type"
+    },
+    "notConfigured": "Not configured",
+    "userType": "Client",
+    "logout": "Sign Out"
+  },
+  "clientForms": {
+    "title": "Service Forms",
+    "progress": "Form {current} of {total}",
+    "previous": "Previous",
+    "next": "Next",
+    "loading": "Loading...",
+    "textPlaceholder": "Enter your answer",
+    "numberPlaceholder": "Enter a number",
+    "confirm": "Confirm",
+    "saving": "Saving...",
+    "saveAndContinue": "Save & Continue",
+    "complete": "Complete Forms",
+    "noFormAvailable": "No forms available for your services",
+    "goToOnboarding": "Complete your onboarding first"
+  },
+  "formTranslations": {
+    "titles": {
+      "migrationProfiling": "Migration Profiling",
+      "investmentProfiling": "Investment Profiling"
+    },
+    "questions": {
+      "residence": "Do you want to reside legally in Mexico?",
+      "whyResidence": "Why?",
+      "beenToMexico": "Have you been to Mexico before?",
+      "irregularStatus": "Have you ever had an irregular status in Mexico?",
+      "mexicanVisa": "Have you obtained a Mexican visa?",
+      "workInMexico": "Do you want to work in Mexico?",
+      "americanVisa": "Do you have an American Visa?",
+      "incomeDeclaration": "Where do you receive your income and where do you declare it?",
+      "currentResidence": "Where do you currently live?",
+      "occupation": "What do you do for a living?",
+      "propertyInterest": "What type of property are you interested in?",
+      "propertyType": "What type of property are you looking for?",
+      "costRange": "In what cost range are you looking for the property? In MXN",
+      "familyUnit": "Family unit",
+      "work": "Work",
+      "investment": "Investment",
+      "retirement": "Retirement/pension",
+      "secondHome": "Second home",
+      "irregularSituation": "I am in an irregular situation",
+      "obtainedVisa": "I obtained a Mexican visa"
+    },
+          "options": {
+        "yes": "Yes",
+        "no": "No",
+        "familyUnit": "Family unit",
+        "work": "Work",
+        "investment": "Investment",
+        "retirement": "Retirement/pension",
+        "secondHome": "Second home",
+              "irregularSituation": "I am in an irregular situation",
+      "obtainedVisa": "I obtained a Mexican visa",
+      "confirm": "Confirm",
+      "accept": "I accept",
+      "agree": "I agree",
+      "temporal": "Temporary",
+      "permanent": "Permanent",
+      "border": "Frontier",
+      "refugee": "Refugee",
+      "sale": "Sale",
+      "rent": "Rent",
+      "apartment": "Apartment",
+      "house": "House",
+      "land": "Land",
+      "commercial": "Commercial",
+      "industrial": "Industrial",
+      "lessThan1M": "<$1M",
+      "oneToThreeM": "$1M-$3M",
+      "threeToFiveM": "$3M-$5M",
+      "fiveToTenM": "$5M-$10M",
+      "moreThan10M": ">$10M"
+      },
+    "placeholders": {
+      "residence": "Residence Mexico",
+      "stay": "Stay in Mexico",
+      "reason": "Reason"
+    }
+  },
+  "clientThankYou": {
+    "title": "Thank You",
+    "thankYouTitle": "Thank You!",
+    "thankYouMessage": "Your forms have been successfully submitted. We appreciate you taking the time to provide us with this information.",
+    "representativeTitle": "Next Steps",
+    "representativeMessage": "A representative from our team will review your information and communicate with you as soon as possible to discuss the next steps in your process.",
+    "contactTitle": "Contact Information",
+    "phone": "+52 998 123 4567",
+    "email": "info[at]globalinvestments.com",
+    "goToProfile": "Go to Profile",
+    "backToHome": "Back to Home"
   }
 } 
